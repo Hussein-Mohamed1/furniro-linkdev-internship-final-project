@@ -103,6 +103,36 @@
   content: "\e900";
 }
 
+.icon-search:before {
+  font-family: "icomoon-nav";
+  content: "\e905";
+}
+
+.icon-whishlist:before {
+  font-family: "icomoon-nav";
+  content: "\e904";
+}
+
+.icon-login:before {
+  font-family: "icomoon-nav";
+  content: "\e903";
+}
+
+.icon-compare:before {
+  font-family: "icomoon-products";
+  content: "\e900";
+}
+
+.icon-share:before {
+  font-family: "icomoon-products";
+  content: "\e902";
+}
+
+.icon-heart:before {
+  font-family: "icomoon-heart";
+  content: "\f001";
+}
+
 %absolute-center {
   position: absolute;
   top: 50%;
