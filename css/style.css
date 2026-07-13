@@ -57,6 +57,29 @@ body {
   font-style: normal;
   font-display: block;
 }
+@font-face {
+  font-family: "icomoon-products";
+  src: url("../fonts/icomoon.eot?cxrvhc");
+  src: url("../fonts/icomoon.eot?cxrvhc#iefix") format("embedded-opentype"), url("../fonts/icomoon.ttf?cxrvhc") format("truetype"), url("../fonts/icomoon.woff?cxrvhc") format("woff"), url("../fonts/icomoon.svg?cxrvhc#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "icomoon-heart";
+  src: url("../fonts-heart/icomoon.woff2") format("woff2"), url("../fonts-heart/icomoon.woff") format("woff"), url("../fonts-heart/icomoon.ttf") format("truetype"), url("../fonts-heart/icomoon.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "icomoon-nav";
+  src: url("../icons/icomoon-v1.0 (1)/fonts/icomoon.eot");
+  src: url("../icons/icomoon-v1.0 (1)/fonts/icomoon.eot#iefix") format("embedded-opentype"), url("../icons/icomoon-v1.0 (1)/fonts/icomoon.ttf") format("truetype"), url("../icons/icomoon-v1.0 (1)/fonts/icomoon.woff") format("woff"), url("../icons/icomoon-v1.0 (1)/fonts/icomoon.svg#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
 [class^=icon-],
 [class*=" icon-"] {
   /* use !important to prevent issues with browser extensions that change fonts */
@@ -78,6 +101,11 @@ body {
 
 .icon-chevron-right:before {
   content: "\e901";
+}
+
+.icon-cart:before {
+  font-family: "icomoon-nav" !important;
+  content: "\e900";
 }
 
 .inspiration-container .inspiration-gallery .inspiration-gallery-left .rectangle .icon-arrow-right, .inspiration-container .inspiration-gallery .circle, .inspiration-container .inspiration-gallery .circle .icon-chevron-right {
@@ -340,47 +368,6 @@ body {
     padding-top: 15px;
   }
 }
-@font-face {
-  font-family: "icomoon";
-  src: url("../fonts/icomoon.eot?cxrvhc");
-  src: url("../fonts/icomoon.eot?cxrvhc#iefix") format("embedded-opentype"), url("../fonts/icomoon.ttf?cxrvhc") format("truetype"), url("../fonts/icomoon.woff?cxrvhc") format("woff"), url("../fonts/icomoon.svg?cxrvhc#icomoon") format("svg");
-  font-weight: normal;
-  font-style: normal;
-  font-display: block;
-}
-@font-face {
-  font-family: "icomoon-heart";
-  src: url("../fonts-heart/icomoon.woff2") format("woff2"), url("../fonts-heart/icomoon.woff") format("woff"), url("../fonts-heart/icomoon.ttf") format("truetype"), url("../fonts-heart/icomoon.otf") format("opentype");
-  font-weight: normal;
-  font-style: normal;
-  font-display: block;
-}
-[class^=icon-],
-[class*=" icon-"] {
-  font-family: "icomoon" !important;
-  speak: never;
-  font-style: normal;
-  font-weight: normal;
-  font-variant: normal;
-  text-transform: none;
-  line-height: 1;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-.icon-compare:before {
-  content: "\e900";
-}
-
-.icon-share:before {
-  content: "\e902";
-}
-
-.icon-heart:before {
-  font-family: "icomoon-heart" !important;
-  content: "\f001";
-}
-
 * {
   margin: 0;
   padding: 0;
