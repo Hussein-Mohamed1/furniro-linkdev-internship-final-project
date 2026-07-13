@@ -52,7 +52,7 @@
 
 @font-face {
     font-family: Montserrat;
-    src: url('./fonts/Montserrat-bold.ttf') format('truetype');
+    src: url('./fonts/Montserrat/static/Montserrat-Bold.ttf') format('truetype');
 
 }
 
@@ -64,7 +64,7 @@
 
 @font-face {
     font-family: Poppins;
-    src: url('./fonts/Poppins-medium.ttf') format('truetype');
+    src: url('./fonts/Poppins/Poppins-Medium.ttf') format('truetype');
 }
 
 @font-face {
