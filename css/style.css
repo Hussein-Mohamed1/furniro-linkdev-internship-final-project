@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("../fonts/Montserrat/static/Montserrat-Bold.ttf");
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 * {
   box-sizing: border-box;
@@ -24,6 +25,12 @@ body {
 
 .poppins-bold {
   font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.Montserrat {
+  font-family: "Montserrat", sans-serif;
   font-weight: 700;
   font-style: normal;
 }
@@ -148,6 +155,123 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+.navbar {
+  width: 90%;
+  margin: 40px auto;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar .container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar .container .logo {
+  display: flex;
+  align-items: center;
+  font-family: Montserrat, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+}
+.navbar .container .logo a {
+  text-decoration: none;
+  color: #000;
+}
+.navbar .container .logo a img {
+  width: 50px;
+  height: 32px;
+  margin-right: 10px;
+}
+.navbar .container .nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.navbar .container .nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 75px;
+  margin: 0;
+  padding: 0;
+}
+.navbar .container .nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+}
+.navbar .container .utility-icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 45px;
+  color: #000;
+  font-size: 24px;
+}
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  .navbar {
+    width: 100%;
+  }
+  .navbar .container {
+    padding: 15px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .navbar .container .nav ul {
+    gap: 30px;
+  }
+  .navbar .container .utility-icons {
+    gap: 25px;
+  }
+  .navbar .container .utility-icons a {
+    font-size: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .navbar {
+    width: 100%;
+  }
+  .navbar .container {
+    padding: 12px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .navbar .container .logo {
+    font-size: 16px;
+    flex-basis: 100%;
+    text-align: center;
+    margin-left: 0;
+  }
+  .navbar .container .logo .logo {
+    font-size: 16px;
+    flex-basis: 100%;
+    text-align: center;
+    margin-left: 0;
+  }
+  .navbar .container .logo .nav {
+    flex-basis: 100%;
+  }
+  .navbar .container .logo .nav ul {
+    gap: 15px;
+  }
+  .navbar .container .logo .nav ul li a {
+    font-size: 12px;
+  }
+  .navbar .container .logo .utility-icons {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 45px;
+    color: #000;
+    font-size: 24px;
+  }
 }
 
 .hero-section .hero-section-container {
@@ -871,5 +995,129 @@ body {
     width: 100%;
     -o-object-fit: cover;
        object-fit: cover;
+  }
+}
+.footer {
+  width: 100%;
+  padding: 60px 80px 20px;
+  background-color: #fff;
+}
+.footer .container {
+  max-width: 90%;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 144px;
+  flex-wrap: wrap;
+}
+.footer .box {
+  display: flex;
+  flex-direction: column;
+}
+.footer .box h3 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+.footer .box p {
+  color: #9F9F9F;
+  line-height: 1.8;
+  max-width: 250px;
+}
+.footer .box h4 {
+  color: #9F9F9F;
+  font-size: 16px;
+  margin-bottom: 55px;
+  font-weight: 400;
+}
+.footer .box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer .box ul li {
+  margin-bottom: 45px;
+}
+.footer .box ul li a {
+  text-decoration: none;
+  color: #000;
+}
+.footer .box form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.footer .box form input {
+  width: 173px;
+  padding: 3px;
+  border: none;
+  border-bottom: 1px solid #000;
+  outline: none;
+  font-size: 14px;
+}
+.footer .box form input::-moz-placeholder {
+  color: #9F9F9F;
+}
+.footer .box form input::placeholder {
+  color: #9F9F9F;
+}
+.footer .box form button {
+  border: none;
+  background: transparent;
+  border-bottom: 1px solid #000;
+  cursor: pointer;
+}
+.footer hr {
+  margin: 50px 0 25px;
+  border: none;
+  height: 1px;
+  background-color: #d9d9d9;
+}
+.footer .copyright {
+  font-size: 16px;
+}
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  .footer .container {
+    gap: 50px;
+    flex-wrap: wrap;
+  }
+  .footer .container .box form input {
+    width: 160px;
+  }
+}
+@media (max-width: 767.99px) {
+  .footer {
+    padding: 20px 12px;
+  }
+  .footer .container {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .footer .container .box {
+    width: 100%;
+    text-align: center;
+    align-items: center;
+  }
+  .footer .container .box h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+  .footer .container .box h4 {
+    font-size: 12px;
+    margin-bottom: 12px;
+  }
+  .footer .container .box ul li {
+    margin-bottom: 20px;
+  }
+  .footer .container .box form {
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+  .footer .container .box form input,
+  .footer .container .box form button {
+    width: 100%;
+    max-width: 240px;
   }
 }/*# sourceMappingURL=style.css.map */
