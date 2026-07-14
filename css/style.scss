@@ -2,7 +2,7 @@
 @use "variables" as *;
 @use "utilities";
 
- //start NAVBAR
+//start NAVBAR
 .navbar {
   width: 90%;
   margin: 40px auto;
@@ -23,21 +23,17 @@
       font-family: Montserrat, sans-serif;
       font-size: 24px;
       font-weight: bold;
-       
-      
-      
+
       a {
         text-decoration: none;
         color: $black;
-        
+
         img {
-        width: 50px;
-        height: 32px;
-        margin-right: 10px;
-      
-       }
+          width: 50px;
+          height: 32px;
+          margin-right: 10px;
+        }
       }
-     
     }
 
     .nav {
@@ -67,10 +63,10 @@
 
     .utility-icons {
       display: flex;
-     flex-direction: row;
-     justify-content: flex-end;
-     gap: 45px;
-     color:$black;
+      flex-direction: row;
+      justify-content: flex-end;
+      gap: 45px;
+      color: $black;
       font-size: 24px;
     }
   }
@@ -83,17 +79,17 @@
       gap: 15px;
 
       .nav {
-      ul {
-        gap: 30px;
+        ul {
+          gap: 30px;
+        }
       }
-     }
-     .utility-icons {
-      gap: 25px;
+      .utility-icons {
+        gap: 25px;
 
-      a {
-        font-size: 20px;
+        a {
+          font-size: 20px;
+        }
       }
-     }
     }
   }
 
@@ -104,51 +100,36 @@
       padding: 12px;
       flex-wrap: wrap;
       gap: 10px;
-    
 
-    .logo {
-      font-size: 16px;
-      flex-basis: 100%;
-      text-align: center;
-      margin-left: 0;
-    
       .logo {
-      font-size: 16px;
-      flex-basis: 100%;
-      text-align: center;
-      margin-left: 0;
-    }
+        font-size: 16px;
+        flex-basis: 100%;
+        text-align: center;
+        margin-left: 0;
+      }
 
-    .nav {
-      flex-basis: 100%;
+      .nav {
+        flex-basis: 100%;
 
-      ul {
-        gap: 15px;
+        ul {
+          gap: 15px;
 
-        li {
-          a {
-            font-size: 12px;
+          li {
+            a {
+              font-size: 12px;
+            }
           }
         }
       }
     }
-.utility-icons {
-     display: flex;
-    flex-direction: row;
-    justify-content: flex-end;
-    gap: 45px;
-    color: $black;
-    font-size: 24px;
-   }
-   
-
-    
-
+    .utility-icons {
+      justify-content: center;
+      gap: 15px;
+      font-size: 16px;
+      flex-basis: 100%;
     }
   }
 }
-}
-
 
 // end NAVBAR
 
@@ -1048,7 +1029,7 @@ body {
         font-size: 14px;
 
         &::placeholder {
-          color:$color-text-footer-gray;
+          color: $color-text-footer-gray;
         }
       }
 
@@ -1076,17 +1057,16 @@ body {
     .container {
       gap: 50px;
       flex-wrap: wrap;
-    
 
-    .box {
-      form {
-        input {
-          width: 160px;
+      .box {
+        form {
+          input {
+            width: 160px;
+          }
         }
       }
     }
   }
-}
 
   @media (max-width: 767.99px) {
     padding: 20px 12px;
@@ -1094,42 +1074,41 @@ body {
     .container {
       flex-direction: column;
       gap: 20px;
-    
 
-    .box {
-      width: 100%;
-      text-align: center;
-      align-items: center;
-
-      h3 {
-        font-size: 16px;
-        margin-bottom: 15px;
-      }
-
-      h4 {
-        font-size: 12px;
-        margin-bottom: 12px;
-      }
-
-      ul {
-        li {
-          margin-bottom: 20px;
-        }
-      }
-
-      form {
-        flex-direction: column;
-        gap: 8px;
+      .box {
+        width: 100%;
+        text-align: center;
         align-items: center;
 
-        input,
-        button {
-          width: 100%;
-          max-width: 240px;
-         }
-       }
-     }
-   }
+        h3 {
+          font-size: 16px;
+          margin-bottom: 15px;
+        }
+
+        h4 {
+          font-size: 12px;
+          margin-bottom: 12px;
+        }
+
+        ul {
+          li {
+            margin-bottom: 20px;
+          }
+        }
+
+        form {
+          flex-direction: column;
+          gap: 8px;
+          align-items: center;
+
+          input,
+          button {
+            width: 100%;
+            max-width: 240px;
+          }
+        }
+      }
+    }
   }
 }
 
