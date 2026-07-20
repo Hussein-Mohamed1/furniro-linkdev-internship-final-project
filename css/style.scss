@@ -800,6 +800,43 @@ body {
         }
       }
     }
+    .inspiration-gallery-right {
+      position: relative;
+      width: 433px; // 372 (main) + 24 (gap) + 37 (side)
+      height: 486px;
+      overflow: hidden;
+      .gallery-img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 486px;
+        object-fit: cover;
+        opacity: 0;
+        pointer-events: none;
+        transition:
+          transform 0.8s ease,
+          opacity 0.8s ease,
+          width 0.8s ease;
+        &.main {
+          opacity: 1;
+          transform: translateX(0);
+          width: 372px;
+        }
+        &.side {
+          opacity: 1;
+          transform: translateX(396px); // 372 + 24 gap
+          width: 37px;
+        }
+        &.exit-left {
+          opacity: 0;
+          transform: translateX(-372px);
+        }
+        &.exit-right {
+          opacity: 0;
+          transform: translateX(433px);
+        }
+      }
+    }
     .circle {
       @extend %absolute-center;
       color: $color-primary;
@@ -807,13 +844,22 @@ body {
       width: 48px;
       height: 48px;
       border-radius: 50%;
-      left: 797px;
       cursor: pointer;
       .icon-chevron-right {
         @extend %absolute-center;
         left: 24px;
         font-size: 24px;
       }
+      &.disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+      }
+    }
+    #next-btn {
+      left: 797px;
+    }
+    #prev-btn {
+      left: 429px;
     }
     .slider-dots {
       position: absolute;
@@ -889,11 +935,31 @@ body {
           left: 173px;
         }
       }
-      .gallery-img-2 {
-        display: none;
-      }
-      .gallery-img-3 {
-        display: none;
+      .inspiration-gallery-right {
+        position: relative;
+        width: auto;
+        height: auto;
+        overflow: visible;
+
+        .gallery-img {
+          position: absolute;
+          top: 0;
+          left: 0;
+          opacity: 0;
+          visibility: hidden;
+          width: 100%;
+          height: auto;
+          transition: opacity 0.8s ease;
+
+          &.main {
+            position: static;
+            opacity: 1;
+            visibility: visible;
+          }
+          &.side {
+            opacity: 0;
+          }
+        }
       }
       .slider-dots {
         position: static;

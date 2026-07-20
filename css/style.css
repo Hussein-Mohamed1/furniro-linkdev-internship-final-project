@@ -249,28 +249,20 @@ body {
     text-align: center;
     margin-left: 0;
   }
-  .navbar .container .logo .logo {
-    font-size: 16px;
-    flex-basis: 100%;
-    text-align: center;
-    margin-left: 0;
-  }
-  .navbar .container .logo .nav {
+  .navbar .container .nav {
     flex-basis: 100%;
   }
-  .navbar .container .logo .nav ul {
+  .navbar .container .nav ul {
     gap: 15px;
   }
-  .navbar .container .logo .nav ul li a {
+  .navbar .container .nav ul li a {
     font-size: 12px;
   }
-  .navbar .container .logo .utility-icons {
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-end;
-    gap: 45px;
-    color: #000;
-    font-size: 24px;
+  .navbar .utility-icons {
+    justify-content: center;
+    gap: 15px;
+    font-size: 16px;
+    flex-basis: 100%;
   }
 }
 
@@ -852,18 +844,62 @@ body {
   font-size: 24px;
   color: #fff;
 }
+.inspiration-container .inspiration-gallery .inspiration-gallery-right {
+  position: relative;
+  width: 433px;
+  height: 486px;
+  overflow: hidden;
+}
+.inspiration-container .inspiration-gallery .inspiration-gallery-right .gallery-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 486px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.8s ease, opacity 0.8s ease, width 0.8s ease;
+}
+.inspiration-container .inspiration-gallery .inspiration-gallery-right .gallery-img.main {
+  opacity: 1;
+  transform: translateX(0);
+  width: 372px;
+}
+.inspiration-container .inspiration-gallery .inspiration-gallery-right .gallery-img.side {
+  opacity: 1;
+  transform: translateX(396px);
+  width: 37px;
+}
+.inspiration-container .inspiration-gallery .inspiration-gallery-right .gallery-img.exit-left {
+  opacity: 0;
+  transform: translateX(-372px);
+}
+.inspiration-container .inspiration-gallery .inspiration-gallery-right .gallery-img.exit-right {
+  opacity: 0;
+  transform: translateX(433px);
+}
 .inspiration-container .inspiration-gallery .circle {
   color: #b88e2f;
   background-color: #fff;
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  left: 797px;
   cursor: pointer;
 }
 .inspiration-container .inspiration-gallery .circle .icon-chevron-right {
   left: 24px;
   font-size: 24px;
+}
+.inspiration-container .inspiration-gallery .circle.disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+.inspiration-container .inspiration-gallery #next-btn {
+  left: 797px;
+}
+.inspiration-container .inspiration-gallery #prev-btn {
+  left: 429px;
 }
 .inspiration-container .inspiration-gallery .slider-dots {
   position: absolute;
@@ -934,11 +970,29 @@ body {
   .inspiration-container .inspiration-gallery .inspiration-gallery-left .rectangle {
     left: 173px;
   }
-  .inspiration-container .inspiration-gallery .gallery-img-2 {
-    display: none;
+  .inspiration-container .inspiration-gallery .inspiration-gallery-right {
+    position: relative;
+    width: auto;
+    height: auto;
+    overflow: visible;
   }
-  .inspiration-container .inspiration-gallery .gallery-img-3 {
-    display: none;
+  .inspiration-container .inspiration-gallery .inspiration-gallery-right .gallery-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    width: 100%;
+    height: auto;
+    transition: opacity 0.8s ease;
+  }
+  .inspiration-container .inspiration-gallery .inspiration-gallery-right .gallery-img.main {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+  }
+  .inspiration-container .inspiration-gallery .inspiration-gallery-right .gallery-img.side {
+    opacity: 0;
   }
   .inspiration-container .inspiration-gallery .slider-dots {
     position: static;
