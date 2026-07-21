@@ -64,7 +64,7 @@
     .utility-icons {
       display: flex;
       flex-direction: row;
-      justify-content: flex-end;
+      justify-content: center;
       gap: 45px;
       color: $black;
       font-size: 24px;
@@ -74,13 +74,14 @@
     width: 100%;
 
     .container {
+      justify-content: center;
       padding: 15px;
       flex-wrap: wrap;
       gap: 15px;
 
       .nav {
         ul {
-          gap: 30px;
+          gap: 3px;
         }
       }
       .utility-icons {
@@ -93,15 +94,20 @@
     }
   }
 
-  @media (max-width: 767px) {
+  @media (max-width: 767.99px) {
     width: 100%;
 
     .container {
+      display:flex;
+      align-items: center;
+      justify-content: center;
       padding: 12px;
       flex-wrap: wrap;
       gap: 10px;
 
       .logo {
+        display: flex;
+        justify-content: center;
         font-size: 16px;
         flex-basis: 100%;
         text-align: center;
@@ -110,8 +116,11 @@
 
       .nav {
         flex-basis: 100%;
+        display: flex;
+        justify-content: center;
 
         ul {
+          justify-content: center;
           gap: 15px;
 
           li {
@@ -123,6 +132,7 @@
       }
     }
     .utility-icons {
+      display:flex;
       justify-content: center;
       gap: 15px;
       font-size: 16px;
@@ -1072,6 +1082,8 @@ body {
     padding: 20px 12px;
 
     .container {
+      display: flex;
+      justify-content: center;
       flex-direction: column;
       gap: 20px;
 
@@ -1098,7 +1110,7 @@ body {
 
         form {
           flex-direction: column;
-          gap: 8px;
+          gap: 20px;
           align-items: center;
 
           input,
@@ -1109,6 +1121,10 @@ body {
         }
       }
     }
+  }
+  .copyright{
+    display: flex;
+    justify-content: center;
   }
 }
 

@@ -210,7 +210,7 @@ body {
 .navbar .container .utility-icons {
   display: flex;
   flex-direction: row;
-  justify-content: flex-end;
+  justify-content: center;
   gap: 45px;
   color: #000;
   font-size: 24px;
@@ -220,12 +220,13 @@ body {
     width: 100%;
   }
   .navbar .container {
+    justify-content: center;
     padding: 15px;
     flex-wrap: wrap;
     gap: 15px;
   }
   .navbar .container .nav ul {
-    gap: 30px;
+    gap: 3px;
   }
   .navbar .container .utility-icons {
     gap: 25px;
@@ -234,43 +235,44 @@ body {
     font-size: 20px;
   }
 }
-@media (max-width: 767px) {
+@media (max-width: 767.99px) {
   .navbar {
     width: 100%;
   }
   .navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     padding: 12px;
     flex-wrap: wrap;
     gap: 10px;
   }
   .navbar .container .logo {
+    display: flex;
+    justify-content: center;
     font-size: 16px;
     flex-basis: 100%;
     text-align: center;
     margin-left: 0;
   }
-  .navbar .container .logo .logo {
-    font-size: 16px;
+  .navbar .container .nav {
     flex-basis: 100%;
-    text-align: center;
-    margin-left: 0;
+    display: flex;
+    justify-content: center;
   }
-  .navbar .container .logo .nav {
-    flex-basis: 100%;
-  }
-  .navbar .container .logo .nav ul {
+  .navbar .container .nav ul {
+    justify-content: center;
     gap: 15px;
   }
-  .navbar .container .logo .nav ul li a {
+  .navbar .container .nav ul li a {
     font-size: 12px;
   }
-  .navbar .container .logo .utility-icons {
+  .navbar .utility-icons {
     display: flex;
-    flex-direction: row;
-    justify-content: flex-end;
-    gap: 45px;
-    color: #000;
-    font-size: 24px;
+    justify-content: center;
+    gap: 15px;
+    font-size: 16px;
+    flex-basis: 100%;
   }
 }
 
@@ -1091,6 +1093,8 @@ body {
     padding: 20px 12px;
   }
   .footer .container {
+    display: flex;
+    justify-content: center;
     flex-direction: column;
     gap: 20px;
   }
@@ -1112,7 +1116,7 @@ body {
   }
   .footer .container .box form {
     flex-direction: column;
-    gap: 8px;
+    gap: 20px;
     align-items: center;
   }
   .footer .container .box form input,
@@ -1120,4 +1124,8 @@ body {
     width: 100%;
     max-width: 240px;
   }
+}
+.footer .copyright {
+  display: flex;
+  justify-content: center;
 }/*# sourceMappingURL=style.css.map */
