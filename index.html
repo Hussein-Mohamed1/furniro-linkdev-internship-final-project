@@ -195,8 +195,9 @@
             <button class="show-more-btn">Show More</button>
         </section>
     </div>
+    <!-- inspiration section -->
 
-    <!-- SHARE YOU FURNITURE-->
+    
     <div class="inspiration-container">
         <div class="inspiration-content">
 
@@ -222,20 +223,29 @@
                 </span>
 
             </div>
-            <img src="imgs/inspiration-2.png" class="gallery-img-2" width="372px" height="486" alt="Room 2">
-            <img src="imgs/inspiration-4.png" class="gallery-img-3" height="486" alt="Room 4">
-            <div class="slider-dots">
-                <span class="dot active"></span>
-                <span class="dot"></span>
-                <span class="dot"></span>
-                <span class="dot"></span>
+            <div class="inspiration-gallery-right">
+                <img src="imgs/inspiration-2.png" class="gallery-img main" alt="Room 2">
+                <img src="imgs/inspiration-3.png" class="gallery-img side" alt="Room 3">
+                <img src="imgs/inspiration-1.png" class="gallery-img" alt="Room 4">
+                <img src="imgs/inspiration-2.png" class="gallery-img" alt="Room 2">
+                <img src="imgs/inspiration-3.png" class="gallery-img" alt="Room 3">
             </div>
-            <span class="circle">
+            <div class="slider-dots">
+
+            </div>
+            <span class="circle" id="next-btn">
+                <span class="icon-chevron-right"></span>
+            </span>
+            <span class="circle disabled" id="prev-btn">
                 <span class="icon-chevron-right"></span>
             </span>
         </div>
     </div>
 
+    <!-- end inspiration section -->
+
+
+    <!-- SHARE YOU FURNITURE-->
 
     <div class="share">
         <div class="share-text">
@@ -270,6 +280,8 @@
             </div>
         </div>
     </div>
+
+<!--END SHARE YOUR FURNITURE-->
 
 
     <!-- start footer -->
@@ -319,6 +331,7 @@
     </footer>
     <!-- end footer -->
 
+    <script src="js/image-slider.js"></script>
 
 </body>
 
