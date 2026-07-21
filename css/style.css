@@ -336,10 +336,11 @@ body {
     padding-left: 10px;
   }
   .hero-section .hero-section-container .hero-section-bg img {
-    width: 100%;
+    width: 250%;
     height: 100%;
     -o-object-fit: cover;
        object-fit: cover;
+    margin-left: -10px;
   }
   .hero-section .hero-section-container .hero-section-bg .hero-section-box {
     background-color: #fff3e3;
@@ -359,21 +360,21 @@ body {
   }
   .hero-section .hero-section-container .hero-section-bg .hero-section-box .hs-box-content .hs-box-text .first {
     color: #333333;
-    font-size: 16px;
+    font-size: clamp(12px, 2vw, 16px);
     font-weight: 600;
     letter-spacing: 3px;
   }
   .hero-section .hero-section-container .hero-section-bg .hero-section-box .hs-box-content .hs-box-text .Second {
     margin: 25px 0;
     color: #b88e2f;
-    font-size: 29px;
+    font-size: clamp(24px, 5vw, 29px);
     font-weight: 700;
     line-height: 26px;
   }
   .hero-section .hero-section-container .hero-section-bg .hero-section-box .hs-box-content .hs-box-text .third {
     margin-bottom: 7px;
     color: #333333;
-    font-size: 20px;
+    font-size: clamp(14px, 3vw, 20px);
     font-weight: 500;
     line-height: 24px;
     margin-top: -6px;
@@ -393,7 +394,7 @@ body {
     width: 100%;
     height: 115%;
     background-color: #b88e2f;
-    font-size: 18px;
+    font-size: clamp(12px, 2.5vw, 18px);
     font-weight: 700;
   }
 }
@@ -465,53 +466,33 @@ body {
   padding-bottom: 46px;
 }
 
-@media (min-width: 320px) and (max-width: 768px) {
+@media (min-width: 320px) and (max-width: 1400px) {
   .share .Furniture-images {
     display: flex;
     flex-direction: column;
     gap: 20px;
     justify-content: center;
-    align-items: baseline;
+    align-items: center;
     position: relative;
   }
   .share .Furniture-images .col1-furn,
   .share .Furniture-images .col2-furn,
   .share .Furniture-images .col3-furn {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+    padding-right: 0;
     align-items: center;
+  }
+  .share .Furniture-images .part1,
+  .share .Furniture-images .part2,
+  .share .Furniture-images .part3,
+  .share .Furniture-images .part4,
+  .share .Furniture-images .part5 {
+    display: flex;
     justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
   }
-  .share .Furniture-images .col1-furn .img36 {
-    display: block;
-    margin: 0 auto;
-    padding-bottom: 16px;
-  }
-  .share .Furniture-images .col1-furn .img37 {
-    margin: 0 auto;
-    display: block;
-    padding-bottom: 16px;
-  }
-  .share .Furniture-images .col1-furn .img39 {
-    padding-right: 19px;
-    padding-bottom: 10px;
-  }
-  .share .Furniture-images .col2-furn .img40 {
-    padding-left: 70px;
-  }
-  .share .Furniture-images .col3-furn .img43 {
-    padding-left: 74px;
-  }
-  .share .Furniture-images .col3-furn .img45 {
-    padding-left: 90px;
-  }
-  .share .Furniture-images .col3-furn .img41 {
-    padding-left: 130px;
-  }
-  .share .Furniture-images .col3-furn .img44 {
-    padding-left: 87px;
-    padding-top: 15px;
+  .share .Furniture-images img {
+    padding: 0;
   }
 }
 * {
