@@ -157,115 +157,6 @@ body {
   align-items: center;
 }
 
-.navbar {
-  width: 90%;
-  margin: 40px auto;
-  padding: 20px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.navbar .container {
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.navbar .container .logo {
-  display: flex;
-  align-items: center;
-  font-family: Montserrat, sans-serif;
-  font-size: 24px;
-  font-weight: bold;
-}
-.navbar .container .logo a {
-  text-decoration: none;
-  color: #000;
-}
-.navbar .container .logo a img {
-  width: 50px;
-  height: 32px;
-  margin-right: 10px;
-}
-.navbar .container .nav {
-  flex: 1;
-  display: flex;
-  justify-content: center;
-}
-.navbar .container .nav ul {
-  display: flex;
-  list-style: none;
-  align-items: center;
-  gap: 75px;
-  margin: 0;
-  padding: 0;
-}
-.navbar .container .nav ul li a {
-  text-decoration: none;
-  color: #000;
-  font-size: 16px;
-  line-height: 24px;
-  font-weight: 500;
-}
-.navbar .container .utility-icons {
-  display: flex;
-  flex-direction: row;
-  justify-content: flex-end;
-  gap: 45px;
-  color: #000;
-  font-size: 24px;
-}
-@media (min-width: 768px) and (max-width: 1199.98px) {
-  .navbar {
-    width: 100%;
-  }
-  .navbar .container {
-    padding: 15px;
-    flex-wrap: wrap;
-    gap: 15px;
-  }
-  .navbar .container .nav ul {
-    gap: 30px;
-  }
-  .navbar .container .utility-icons {
-    gap: 25px;
-  }
-  .navbar .container .utility-icons a {
-    font-size: 20px;
-  }
-}
-@media (max-width: 767px) {
-  .navbar {
-    width: 100%;
-  }
-  .navbar .container {
-    padding: 12px;
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-  .navbar .container .logo {
-    font-size: 16px;
-    flex-basis: 100%;
-    text-align: center;
-    margin-left: 0;
-  }
-  .navbar .container .nav {
-    flex-basis: 100%;
-  }
-  .navbar .container .nav ul {
-    gap: 15px;
-  }
-  .navbar .container .nav ul li a {
-    font-size: 12px;
-  }
-  .navbar .utility-icons {
-    justify-content: center;
-    gap: 15px;
-    font-size: 16px;
-    flex-basis: 100%;
-  }
-}
-
 .hero-section .hero-section-container {
   width: 100%;
   margin: 100px 0;
@@ -326,6 +217,7 @@ body {
   background-color: #b88e2f;
   font-size: 16px;
   font-weight: 700;
+  cursor: pointer;
 }
 
 @media (min-width: 200px) and (max-width: 768px) {
@@ -495,6 +387,115 @@ body {
     padding: 0;
   }
 }
+.navbar {
+  width: 90%;
+  margin: 40px auto;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar .container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar .container .logo {
+  display: flex;
+  align-items: center;
+  font-family: Montserrat, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+}
+.navbar .container .logo a {
+  text-decoration: none;
+  color: #000;
+}
+.navbar .container .logo a img {
+  width: 50px;
+  height: 32px;
+  margin-right: 10px;
+}
+.navbar .container .nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.navbar .container .nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 75px;
+  margin: 0;
+  padding: 0;
+}
+.navbar .container .nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+}
+.navbar .container .utility-icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 45px;
+  color: #000;
+  font-size: 24px;
+}
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  .navbar {
+    width: 100%;
+  }
+  .navbar .container {
+    padding: 15px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .navbar .container .nav ul {
+    gap: 30px;
+  }
+  .navbar .container .utility-icons {
+    gap: 25px;
+  }
+  .navbar .container .utility-icons a {
+    font-size: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .navbar {
+    width: 100%;
+  }
+  .navbar .container {
+    padding: 12px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .navbar .container .logo {
+    font-size: 16px;
+    flex-basis: 100%;
+    text-align: center;
+    margin-left: 0;
+  }
+  .navbar .container .nav {
+    flex-basis: 100%;
+  }
+  .navbar .container .nav ul {
+    gap: 15px;
+  }
+  .navbar .container .nav ul li a {
+    font-size: 12px;
+  }
+  .navbar .utility-icons {
+    justify-content: center;
+    gap: 15px;
+    font-size: 16px;
+    flex-basis: 100%;
+  }
+}
+
 * {
   margin: 0;
   padding: 0;
