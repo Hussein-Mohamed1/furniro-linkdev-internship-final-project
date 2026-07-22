@@ -1,4 +1,6 @@
-@use "variables" as *;
+// Footer
+
+@use "../abstracts/variables" as *;
 
 
 .footer {
@@ -151,10 +153,11 @@
       }
     }
   }
-  .copyright{
+
+  .copyright {
     display: flex;
     justify-content: center;
   }
 }
 
-//end footer
+// end footer

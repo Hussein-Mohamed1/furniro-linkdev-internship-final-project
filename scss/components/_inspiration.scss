@@ -1,309 +1,14 @@
-@use "general";
-@use "variables" as *;
-@use "utilities";
-@use "mixins" as *;
-@use "hero.scss" as *;
-@use "share.scss" as *;
-@use "nav.scss" as *;
-@use "footer.scss" as *;
+// Inspiration
 
-
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
-
-$font-main: "Poppins", sans-serif;
-
-$color-heading: #333333;
-$color-text-dark: #3a3a3a;
-$color-text-gray: #666666;
-$color-text-light-gray: #898989;
-$color-old-price: #b0b0b0;
-$color-white: #ffffff;
-
-$color-discount: #e97171;
-$color-new: #2ec1ac;
-$color-cart-text: #b88e2f;
-
-$card-width: 285px;
-$range-item-width: 381px;
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: $font-main;
-}
-
-.browse-range {
-  text-align: center;
-  padding: 56px 20px 60px;
-
-  h2 {
-    font-size: 32px;
-    font-weight: bold;
-    color: $color-heading;
-    margin-bottom: 0;
-  }
-
-  > p {
-    font-size: 20px;
-    font-weight: 400;
-    color: $color-text-gray;
-    margin-bottom: 40px;
-  }
-}
-
-.range-items {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-}
-
-.range-item {
-  flex: 0 1 $range-item-width;
-  max-width: $range-item-width;
-  min-width: 0;
-
-  img {
-    width: 100%;
-    height: 480px;
-    object-fit: cover;
-  }
-
-  p {
-    font-size: 20px;
-    font-weight: bold;
-    color: $color-heading;
-    margin-top: 30px;
-  }
-}
-
-.our-products {
-  text-align: center;
-  padding: 40px 20px 80px;
-
-  h2 {
-    font-size: 32px;
-    font-weight: bold;
-    color: $color-heading;
-    margin-bottom: 32px;
-  }
-}
-
-.products-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 32px;
-}
-
-.product-card {
-  flex: 0 1 $card-width;
-  max-width: $card-width;
-  text-align: left;
-  background-color: $color-white;
-
-  h3 {
-    font-size: 20px;
-    font-weight: 600;
-    color: $color-text-dark;
-    line-height: 1.2;
-    padding: 16px 16px 8px;
-  }
-
-  .description {
-    font-size: 14px;
-    font-weight: 500;
-    color: $color-text-light-gray;
-    padding: 0 16px 8px;
-  }
-
-  .price {
-    padding: 0 16px 16px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-}
-
-.product-image {
-  position: relative;
-
-  img {
-    width: 100%;
-    height: 301px;
-    object-fit: cover;
-  }
-}
-
-.badge {
-  position: absolute;
-  top: 24px;
-  right: 24px;
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  font-size: 16px;
-  font-weight: 500;
-  line-height: 1.5;
-  color: $color-white;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  &.discount {
-    background-color: $color-discount;
-  }
-
-  &.new {
-    background-color: $color-new;
-  }
-}
-
-.current-price {
-  font-weight: 600;
-  color: $color-text-dark;
-}
-
-.old-price {
-  font-size: 16px;
-  font-weight: 400;
-  color: $color-old-price;
-  text-decoration: line-through;
-}
-
-.hover-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.5);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 24px;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.product-image:hover .hover-overlay {
-  opacity: 1;
-}
-
-.add-to-cart {
-  width: 202px;
-  height: 48px;
-  background-color: $color-white;
-  color: $color-cart-text;
-  border: none;
-  font-family: $font-main;
-  font-weight: 600;
-  font-size: 16px;
-  line-height: 1.5;
-  cursor: pointer;
-}
-
-.hover-actions {
-  display: flex;
-  gap: 20px;
-
-  span {
-    color: $color-white;
-    font-size: 16px;
-    font-weight: 600;
-    line-height: 1.5;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 4px;
-  }
-}
-
-.show-more-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 245px;
-  height: 48px;
-  margin: 32px auto 0;
-  background-color: transparent;
-  border: 1px solid $color-cart-text;
-  color: $color-cart-text;
-  font-family: $font-main;
-  font-weight: 600;
-  font-size: 16px;
-  line-height: 1.5;
-  cursor: pointer;
-}
-
-// Tablet
-@media (max-width: 1024px) {
-  .range-items {
-    flex-wrap: wrap;
-  }
-
-  .range-item {
-    flex: 1 1 45%;
-    max-width: 45%;
-  }
-
-  .product-card {
-    flex: 1 1 45%;
-    max-width: 45%;
-  }
-}
-
-// Mobile
-@media (max-width: 600px) {
-  .browse-range h2,
-  .our-products h2 {
-    font-size: 24px;
-  }
-
-  .browse-range > p {
-    font-size: 16px;
-  }
-
-  .range-items {
-    flex-direction: column;
-  }
-
-  .range-item {
-    flex: 1 1 100%;
-    max-width: 100%;
-
-    img {
-      height: 320px;
-    }
-  }
-
-  .product-card {
-    flex: 1 1 100%;
-    max-width: 100%;
-  }
-
-  .products-grid {
-    gap: 20px;
-  }
-
-  .show-more-btn {
-    width: 100%;
-    max-width: 245px;
-  }
-}
-
-// style for inspiration section
-/* ===========================Custom Styles=========================== */
+@use "../abstracts/variables" as *;
+@use "../abstracts/placeholders";
 
 .inspiration-container {
   display: flex;
   align-items: center;
   padding: 64px 0px 24px 100px;
   background-color: $color-background;
+
   .inspiration-content {
     h2 {
       font-size: 40px;
@@ -312,6 +17,7 @@ body {
       width: 422px;
       color: $color-text-primary;
     }
+
     p {
       font-size: 16px;
       font-family: "Poppins-Medium";
@@ -320,6 +26,7 @@ body {
       margin-bottom: 25px;
       color: $color-text-secondary;
     }
+
     button {
       background-color: $color-primary;
       color: $white;
@@ -331,13 +38,16 @@ body {
       max-width: 176px;
     }
   }
+
   .inspiration-gallery {
     position: relative;
     display: flex;
     gap: 24px;
     margin-left: 42px;
+
     .inspiration-gallery-left {
       position: relative;
+
       .cart-info {
         background: rgba(255, 255, 255, 0.6);
         backdrop-filter: blur(32px);
@@ -348,6 +58,7 @@ body {
         position: absolute;
         bottom: 24px;
         left: 24px;
+
         .card-category {
           display: flex;
           align-items: center;
@@ -355,18 +66,21 @@ body {
           font-family: "Poppins-Medium";
           color: $color-text-secondary;
           font-size: 16px;
+
           .separator {
             width: 27px;
             height: 1px;
             background-color: $color-text-secondary;
           }
         }
+
         h3 {
           font-family: "Poppins-SemiBold";
           font-size: 28px;
           color: $color-text-primary;
         }
       }
+
       .rectangle {
         display: inline-block;
         width: 48px;
@@ -375,6 +89,7 @@ body {
         position: absolute;
         left: 241px;
         bottom: 24px;
+
         .icon-arrow-right {
           @extend %absolute-center;
           left: 22px;
@@ -383,11 +98,13 @@ body {
         }
       }
     }
+
     .inspiration-gallery-right {
       position: relative;
       width: 433px; // 372 (main) + 24 (gap) + 37 (side)
       height: 486px;
       overflow: hidden;
+
       .gallery-img {
         position: absolute;
         top: 0;
@@ -400,26 +117,31 @@ body {
           transform 0.8s ease,
           opacity 0.8s ease,
           width 0.8s ease;
+
         &.main {
           opacity: 1;
           transform: translateX(0);
           width: 372px;
         }
+
         &.side {
           opacity: 1;
           transform: translateX(396px); // 372 + 24 gap
           width: 37px;
         }
+
         &.exit-left {
           opacity: 0;
           transform: translateX(-372px);
         }
+
         &.exit-right {
           opacity: 0;
           transform: translateX(433px);
         }
       }
     }
+
     .circle {
       @extend %absolute-center;
       color: $color-primary;
@@ -428,22 +150,27 @@ body {
       height: 48px;
       border-radius: 50%;
       cursor: pointer;
+
       .icon-chevron-right {
         @extend %absolute-center;
         left: 24px;
         font-size: 24px;
       }
+
       &.disabled {
         opacity: 0.7;
         cursor: not-allowed;
       }
     }
+
     #next-btn {
       left: 797px;
     }
+
     #prev-btn {
       left: 429px;
     }
+
     .slider-dots {
       position: absolute;
       bottom: 42px;
@@ -451,17 +178,20 @@ body {
       transform: translateX(-50%);
       display: flex;
       gap: 20px;
+
       .dot {
         width: 11px;
         height: 11px;
         border-radius: 50%;
         background-color: $color-slider;
         cursor: pointer;
+
         &.active {
           background-color: $color-primary;
           outline: 1px solid $color-primary;
           outline-offset: 7px;
         }
+
         &:hover {
           background-color: $color-primary;
         }
@@ -484,40 +214,49 @@ body {
     padding: 48px 40px 40px 60px;
     align-items: center;
     justify-content: center;
+
     .inspiration-content {
       h2 {
         font-size: 30px;
       }
+
       p {
         font-size: 14px;
         max-width: 380px;
       }
     }
+
     .inspiration-gallery {
       flex-wrap: wrap;
       flex-direction: column;
       gap: 14px;
       margin-left: 0;
       align-items: center;
+
       .inspiration-gallery-left {
         .gallery-img-main {
           min-height: 420px;
           object-fit: cover;
           display: block;
         }
+
         .cart-info {
           padding: 18px 16px;
+
           h3 {
             font-size: 16px;
           }
+
           .card-category {
             font-size: 12px;
           }
         }
+
         .rectangle {
           left: 173px;
         }
       }
+
       .inspiration-gallery-right {
         position: relative;
         width: auto;
@@ -539,11 +278,13 @@ body {
             opacity: 1;
             visibility: visible;
           }
+
           &.side {
             opacity: 0;
           }
         }
       }
+
       .slider-dots {
         position: static;
         transform: none;
@@ -563,35 +304,43 @@ body {
     align-items: center;
     padding: 40px 24px 48px;
     text-align: center;
+
     .inspiration-content {
       h2 {
         font-size: 26px;
         width: 100%;
       }
+
       p {
         font-size: 14px;
         max-width: 100%;
         margin: 8px auto 20px;
       }
+
       button {
         padding: 10px 32px;
       }
     }
+
     .inspiration-gallery {
       margin-top: 20px;
       gap: 20px;
+
       .inspiration-gallery-left {
         .cart-info {
           padding: 12px 14px;
           left: 10px;
           bottom: 10px;
+
           h3 {
             font-size: 16px;
           }
+
           .card-category {
             font-size: 12px;
           }
         }
+
         .rectangle {
           left: 154px;
           bottom: 10px;
@@ -609,4 +358,3 @@ body {
     object-fit: cover;
   }
 }
-
