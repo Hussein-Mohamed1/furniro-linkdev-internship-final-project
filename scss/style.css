@@ -526,7 +526,6 @@ body {
     max-width: 245px;
   }
 }
-/* ===========================Custom Styles=========================== */
 .inspiration-container {
   display: flex;
   align-items: center;
@@ -566,6 +565,22 @@ body {
 }
 .inspiration-container .inspiration-gallery .inspiration-gallery-left {
   position: relative;
+  width: 404px;
+  height: 582px;
+}
+.inspiration-container .inspiration-gallery .inspiration-gallery-left .gallery-img-main {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 404px;
+  height: 582px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+.inspiration-container .inspiration-gallery .inspiration-gallery-left .gallery-img-main.active {
+  opacity: 1;
 }
 .inspiration-container .inspiration-gallery .inspiration-gallery-left .cart-info {
   background: rgba(255, 255, 255, 0.6);
@@ -663,8 +678,8 @@ body {
 .inspiration-container .inspiration-gallery #next-btn {
   left: 797px;
 }
-.inspiration-container .inspiration-gallery #prev-btn {
-  left: 429px;
+.inspiration-container .inspiration-gallery #prev-btn .icon-chevron-right {
+  transform: translate(-50%, -50%) scaleX(-1);
 }
 .inspiration-container .inspiration-gallery .slider-dots {
   position: absolute;
@@ -724,7 +739,7 @@ body {
     display: block;
   }
   .inspiration-container .inspiration-gallery .inspiration-gallery-left .cart-info {
-    padding: 18px 16px;
+    padding: 22px 16px;
   }
   .inspiration-container .inspiration-gallery .inspiration-gallery-left .cart-info h3 {
     font-size: 16px;
@@ -739,24 +754,9 @@ body {
     position: relative;
     width: auto;
     height: auto;
-    overflow: visible;
+    overflow: hidden;
   }
   .inspiration-container .inspiration-gallery .inspiration-gallery-right .gallery-img {
-    position: absolute;
-    top: 0;
-    left: 0;
-    opacity: 0;
-    visibility: hidden;
-    width: 100%;
-    height: auto;
-    transition: opacity 0.8s ease;
-  }
-  .inspiration-container .inspiration-gallery .inspiration-gallery-right .gallery-img.main {
-    position: static;
-    opacity: 1;
-    visibility: visible;
-  }
-  .inspiration-container .inspiration-gallery .inspiration-gallery-right .gallery-img.side {
     opacity: 0;
   }
   .inspiration-container .inspiration-gallery .slider-dots {

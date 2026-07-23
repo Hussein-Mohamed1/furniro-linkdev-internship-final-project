@@ -1,8 +1,12 @@
 const images = document.querySelectorAll('.inspiration-gallery-right .gallery-img');
+const mainImages = document.querySelectorAll('.inspiration-gallery-left .gallery-img-main');
 const nextBtn = document.getElementById('next-btn');
 const prevBtn = document.getElementById('prev-btn');
 const dotsContainer = document.querySelector('.slider-dots');
 const totalImages = images.length;
+const imageNumElement = document.querySelector('.card-category span:first-child');
+const imageTitleElement = document.querySelector('.card-category span:last-child');
+const imageTitleH3Element = document.querySelector('.cart-info h3');
 let currentIndex = 0;
 
 // create dots based on the number of images
@@ -17,16 +21,8 @@ const dots = document.querySelectorAll('.slider-dots .dot');
 
 // check function to control the state of next and previous buttons
 function checker(index) {
-    if (index === 0) {
-        prevBtn.classList.add('disabled');
-    } else {
-        prevBtn.classList.remove('disabled');
-    }
-    if (index === totalImages - 1) {
-        nextBtn.classList.add('disabled');
-    } else {
-        nextBtn.classList.remove('disabled');
-    }
+    prevBtn.classList.toggle('disabled', index === 0);
+    nextBtn.classList.toggle('disabled', index === totalImages - 1);
 }
 
 // function to show the image based on the current index
@@ -42,6 +38,16 @@ function showImage(index) {
             img.classList.add('slide-left');
         } else {
             img.classList.add('slide-right');
+        }
+    });
+    mainImages.forEach((img, i) => {
+        if (i === index) {
+            img.classList.add('active');
+            imageNumElement.textContent = (i + 1).toString().padStart(2, '0');
+            imageTitleElement.textContent = img.getAttribute('data-category');
+            imageTitleH3Element.textContent = img.getAttribute('data-title');
+        } else {
+            img.classList.remove('active');
         }
     });
 
