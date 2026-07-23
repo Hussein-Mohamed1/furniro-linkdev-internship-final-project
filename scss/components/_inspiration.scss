@@ -47,7 +47,22 @@
 
     .inspiration-gallery-left {
       position: relative;
+      width: 404px;
+      height: 582px;
+      .gallery-img-main {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 404px;
+        height: 582px;
+        object-fit: cover;
+        opacity: 0;
+        transition: opacity 0.6s ease;
 
+        &.active {
+          opacity: 1;
+        }
+      }
       .cart-info {
         background: rgba(255, 255, 255, 0.6);
         backdrop-filter: blur(32px);
@@ -168,7 +183,9 @@
     }
 
     #prev-btn {
-      left: 429px;
+      .icon-chevron-right {
+        transform: translate(-50%, -50%) scaleX(-1);
+      }
     }
 
     .slider-dots {
@@ -241,7 +258,7 @@
         }
 
         .cart-info {
-          padding: 18px 16px;
+          padding: 22px 16px;
 
           h3 {
             font-size: 16px;
@@ -261,27 +278,10 @@
         position: relative;
         width: auto;
         height: auto;
-        overflow: visible;
+        overflow: hidden;
 
         .gallery-img {
-          position: absolute;
-          top: 0;
-          left: 0;
           opacity: 0;
-          visibility: hidden;
-          width: 100%;
-          height: auto;
-          transition: opacity 0.8s ease;
-
-          &.main {
-            position: static;
-            opacity: 1;
-            visibility: visible;
-          }
-
-          &.side {
-            opacity: 0;
-          }
         }
       }
 
