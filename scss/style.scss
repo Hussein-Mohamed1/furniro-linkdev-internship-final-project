@@ -11,9 +11,8 @@
 @use "base/global";
 
 // --- Components ---
-@use "components/banners/shopbanner";
-@use "components/banners/cartbanner";
-@use "components/description";
+@use "components/banners/banner";
+@use "components/product-description-review";
 @use "components/hero";
 @use "components/browse-range";
 @use "components/our-products";
