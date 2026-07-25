@@ -1,0 +1,4 @@
+// Mixins
+@mixin responsive-font($min, $vw, $max) {
+  font-size: clamp($min, $vw, $max);
+}
