@@ -2,7 +2,6 @@
 
 @use "../abstracts/variables" as *;
 
-
 .footer {
   width: 100%;
   padding: 60px 80px 20px;
@@ -152,12 +151,11 @@
         }
       }
     }
-  }
 
-  .copyright {
-    display: flex;
-    justify-content: center;
+    .copyright {
+      display: flex;
+      justify-content: center;
+    }
   }
 }
-
 // end footer

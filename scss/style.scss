@@ -11,6 +11,9 @@
 @use "base/global";
 
 // --- Components ---
+@use "components/banners/shopbanner";
+@use "components/banners/cartbanner";
+@use "components/description";
 @use "components/hero";
 @use "components/browse-range";
 @use "components/our-products";
@@ -24,3 +27,4 @@
 
 // --- Pages ---
 @use "pages/home";
+
