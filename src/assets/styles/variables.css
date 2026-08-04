@@ -1,0 +1,93 @@
+/* light mode */
+
+:root {
+    /* fonts */
+
+    --font-primary: "Poppins", sans-serif;
+    --font-secondary: "Montserrat", sans-serif;
+
+    /* brand */
+
+    --color-primary: #b88e2f;
+
+    /* backgrounds */
+
+    --color-background: #fcf8f3;
+    --color-background-secondary: #f9f1e7;
+    --color-surface: #ffffff;
+
+    /* text */
+
+    --color-heading: #333333;
+    --color-text-dark: #3a3a3a;
+    --color-text-gray: #666666;
+    --color-text-light-gray: #898989;
+    --color-text-secondary: #616161;
+    --color-text-footer: #9f9f9f;
+
+    /* ui */
+
+    --color-discount: #e97171;
+    --color-new: #2ec1ac;
+    --color-old-price: #b0b0b0;
+    --color-slider: #d8d8d8;
+
+    /* cart */
+
+    --color-cart-border: #d9d9d9;
+
+    /* product */
+
+    --color-product-separator: #d9d9d9;
+    --color-star: #ffc700;
+
+    /* neutral */
+
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+}
+
+/* dark mode */
+
+[data-theme="dark"] {
+    /* brand */
+
+    --color-primary: #d4a94f;
+
+    /* backgrounds */
+
+    --color-background: #121212;
+    --color-background-secondary: #1b1b1b;
+    --color-surface: #242424;
+
+    /* text */
+
+    --color-heading: #ffffff;
+    --color-text-dark: #f5f5f5;
+    --color-text-gray: #d4d4d4;
+    --color-text-light-gray: #b5b5b5;
+    --color-text-secondary: #c2c2c2;
+    --color-text-footer: #9a9a9a;
+
+    /* ui */
+
+    --color-discount: #ff8b8b;
+    --color-new: #41d9c2;
+    --color-old-price: #8f8f8f;
+    --color-slider: #555555;
+
+    /* cart */
+
+    --color-cart-border: #404040;
+
+    /* product */
+
+    --color-product-separator: #404040;
+    --color-star: #ffc700;
+
+    /* neutral */
+
+    --color-white: #ffffff;
+    --color-black: #000000;
+}

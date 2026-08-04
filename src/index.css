@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import "./assets/styles/icomoon.css";
+@import "./assets/styles/fonts.css";
+@import "./assets/styles/variables.css";
+
+@theme {
+  /* Fonts */
+  --font-primary: var(--font-primary);
+  --font-secondary: var(--font-secondary);
+
+  /* Colors */
+  --color-primary: var(--color-primary);
+
+  --color-background: var(--color-background);
+  --color-background-secondary: var(--color-background-secondary);
+  --color-surface: var(--color-surface);
+
+  --color-heading: var(--color-heading);
+  --color-text-dark: var(--color-text-dark);
+  --color-text-gray: var(--color-text-gray);
+  --color-text-light-gray: var(--color-text-light-gray);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-footer: var(--color-text-footer);
+
+  --color-discount: var(--color-discount);
+  --color-new: var(--color-new);
+  --color-old-price: var(--color-old-price);
+
+  --color-slider: var(--color-slider);
+  --color-cart-border: var(--color-cart-border);
+  --color-product-separator: var(--color-product-separator);
+  --color-star: var(--color-star);
+
+  --color-white: var(--color-white);
+  --color-black: var(--color-black);
+}
