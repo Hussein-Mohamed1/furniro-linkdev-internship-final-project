@@ -115,3 +115,15 @@
 .icon-settings:before {
     content: "\e994";
 }
+
+.icon-filter:before {
+    content: "\e992";
+}
+
+.icon-grid:before {
+    content: "\e916";
+}
+
+.icon-list:before {
+    content: "\e917";
+}
