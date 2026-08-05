@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import logo from "../../assets/images/common/logo.png";
+import { DropdownMenuBasic } from "./DropdownMenuBasic";
 
 export default function NavBar() {
   return (
@@ -12,7 +13,7 @@ export default function NavBar() {
           </Link>
         </div>
 
-        <div className="flex flex-1 justify-center">
+        <div className="hidden md:flex-1 justify-center md:flex">
           <ul className="m-0 flex list-none items-center gap-19 p-0">
             <li>
               <Link
@@ -47,6 +48,9 @@ export default function NavBar() {
               </Link>
             </li>
           </ul>
+        </div>
+        <div className="md:hidden">
+          <DropdownMenuBasic />
         </div>
 
         <div className="flex items-center gap-11.25 text-2xl text-[var(--color-black)]">
