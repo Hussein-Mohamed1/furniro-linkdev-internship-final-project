@@ -1,3 +1,6 @@
+import { products } from "../../data.JS";
+
 export default function CartItem() {
-  return <div>CartItem</div>;
+  const data = products;
+  return <div></div>;
 }
