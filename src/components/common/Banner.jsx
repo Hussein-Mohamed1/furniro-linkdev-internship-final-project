@@ -13,7 +13,7 @@ export default function Banner() {
 
                 <div className="relative z-10 flex h-full w-full flex-col items-center justify-center gap-[10px]">
                     
-                    <h2 className="m-0 text-[48px] font-medium text-black">shop</h2>
+                    <h2 className="m-0 text-5xl font-medium text-black">shop</h2>
 
                     <div className="flex items-center gap-[10px] text-base font-medium text-black">
                         <Link className="text-black no-underline" to="/">

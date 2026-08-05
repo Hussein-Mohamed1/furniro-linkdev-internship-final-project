@@ -18,7 +18,7 @@ export default function CartBanner() {
                         src={logo}
                         alt="Furniro Logo"
                     />
-                    <h2 className="m-0 text-[48px] font-medium text-black">cart</h2>
+                    <h2 className="m-0 text-5xl font-medium text-black">cart</h2>
 
                     <div className="flex items-center gap-[10px] text-base font-medium text-black">
                         <Link className="text-black no-underline" to="/">
