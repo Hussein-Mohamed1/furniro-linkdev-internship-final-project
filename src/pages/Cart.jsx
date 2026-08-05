@@ -1,6 +1,4 @@
-import CartBanner from '../components/cart/CartBanner';
+import Banner from "../components/common/Banner";
 export default function Cart() {
-  return (
-    <CartBanner/>
-  );
+  return <Banner isCartPage={true} />;
 }
