@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 export default function Banner({ isCartPage = false }) {
   return (
-    <section className="relative h-[316px] w-full overflow-hidden font-primary">
+    <section className="relative h-79 w-full overflow-hidden font-primary">
       <div className="relative h-full w-full">
         <img
           className="absolute inset-0 h-full w-full object-cover"
@@ -12,11 +12,11 @@ export default function Banner({ isCartPage = false }) {
           alt="shop banner"
         />
 
-        <div className="relative z-10 flex h-full w-full flex-col items-center justify-center gap-[10px]">
+        <div className="relative z-10 flex h-full w-full flex-col items-center justify-center gap-1 ">
           {isCartPage ? (
             <>
               <img
-                className="block h-auto w-[77px]"
+                className="block h-auto w-19.25"
                 src={logo}
                 alt="Furniro Logo"
               />
@@ -25,15 +25,17 @@ export default function Banner({ isCartPage = false }) {
             <></>
           )}
           <h2 className="m-0 text-5xl font-medium text-black">
-            {isCartPage ? "cart" : "shop"}
+            {isCartPage ? "Cart" : "Shop"}
           </h2>
-
-          <div className="flex items-center gap-[10px] text-base font-medium text-black">
+       
+          <div className="flex items-center gap-2.5 text-base font-medium text-black mt-1.25">
             <Link className="text-black no-underline" to="/">
               Home
             </Link>
             <span className="icon-chevron-right"></span>
-            <p className="m-0 text-black">shop</p>
+            <p className="m-0 text-4 font-light text-black">
+            {isCartPage ? "Cart" : "Shop"}
+          </p>
           </div>
         </div>
       </div>

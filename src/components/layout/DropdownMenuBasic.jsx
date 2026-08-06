@@ -1,6 +1,7 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
+import { Link as MenuLink } from "react-router-dom";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -11,22 +12,42 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 
+
 export function DropdownMenuBasic() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger render={<Button variant="outline">☰</Button>} />
       <DropdownMenuContent>
         <DropdownMenuGroup>
-          <DropdownMenuItem>Home</DropdownMenuItem>
-          <DropdownMenuItem>Shop</DropdownMenuItem>
-          <DropdownMenuItem>About</DropdownMenuItem>
-          <DropdownMenuItem>Contact</DropdownMenuItem>
+          <DropdownMenuItem className="flex-1 justify-center px-0.75 py-1"><MenuLink to="/">Home</MenuLink></DropdownMenuItem>
+          <DropdownMenuItem className="flex-1 justify-center px-0.75 py-1"> <MenuLink to="/shop">Shop</MenuLink></DropdownMenuItem>
+          <DropdownMenuItem className="flex-1 justify-center px-0.75 py-1"><MenuLink to="/product/1" >About</MenuLink></DropdownMenuItem>
+          <DropdownMenuItem className="flex-1 justify-center px-0.75 py-1"> <MenuLink to="/cart" >Contact</MenuLink></DropdownMenuItem>
+        </DropdownMenuGroup>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+}
+
+
+
+
+export function DropdownMenuBasicPHone() {
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger render={<Button variant="outline">☰</Button>} />
+      <DropdownMenuContent>
+        <DropdownMenuGroup>
+          < DropdownMenuItem className="flex-1 justify-center px-0.75 py-1"><MenuLink to="/">Home</MenuLink></DropdownMenuItem>
+          <DropdownMenuItem className="flex-1 justify-center px-0.75 py-1"> <MenuLink to="/shop">Shop</MenuLink></DropdownMenuItem>
+          <DropdownMenuItem className="flex-1 justify-center px-0.75 py-1"><MenuLink to="/product/1" >About</MenuLink></DropdownMenuItem>
+          <DropdownMenuItem className="flex-1 justify-center px-0.75 py-1"> <MenuLink to="/cart" >Contact</MenuLink></DropdownMenuItem>
         </DropdownMenuGroup>
         <DropdownMenuSeparator />
-        <DropdownMenuItem className="icon-login" />
-        <DropdownMenuItem className="icon-search" />
-        <DropdownMenuItem className="icon-heart" />
-        <DropdownMenuItem className="icon-cart" />
+        <DropdownMenuItem className="icon-login flex-1 justify-center px-0.75 py-1" />
+        <DropdownMenuItem className="icon-search flex-1 justify-center px-0.75 py-1" />
+        <DropdownMenuItem className="icon-heart flex-1 justify-center px-0.75 py-1" />
+        <DropdownMenuItem className="icon-cart flex-1 justify-center px-0.75 py-1" />
       </DropdownMenuContent>
     </DropdownMenu>
   );
