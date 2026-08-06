@@ -5,7 +5,7 @@ export default function QuantitySelector({
   onDecrease,
 }) {
   return (
-    <div className="flex items-center font-primary font-medium text-base gap-8.75 rounded-[10px] border border-text-footer px-3.75 py-4.75">
+    <div className="flex items-center justify-evenly font-primary font-medium text-base gap-8.75 rounded-[10px] border border-text-footer px-3.75 py-4.75 md:justify-start">
       <button
         onClick={onDecrease}
         disabled={quantity === 1}

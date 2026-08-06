@@ -6,7 +6,7 @@ const images = [
 ];
 export default function ProductThumbnails() {
   return (
-    <div className="flex flex-col gap-8">
+    <div className="flex flex-row justify-evenly md:justify-start gap-0 md:flex-col md:gap-8">
       {images.map((image, index) => (
         <div
           key={index}

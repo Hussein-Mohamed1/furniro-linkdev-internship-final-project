@@ -24,7 +24,7 @@ export default function ProductActions({ product, onAddToCart }) {
   };
 
   return (
-    <div className="flex gap-2.5">
+    <div className="flex flex-col md:flex-row gap-2.5">
       <QuantitySelector
         quantity={quantity}
         maxQuantity={product.maxQuantity}

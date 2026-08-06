@@ -17,7 +17,7 @@ const productData = {
 
 export default function ProductInfoContent() {
   return (
-    <div>
+    <div className="flex flex-col items-center text-center xl:items-start xl:text-start">
       <h2 className="font-primary font-normal text-[2.625rem]">
         {productData.title}
       </h2>
@@ -31,7 +31,7 @@ export default function ProductInfoContent() {
           {productData.reviewsCount} Customer Review
         </span>
       </div>
-      <p className="font-primary font-normal text-[0.8125rem] w-106">
+      <p className="font-primary font-normal text-[0.8125rem] w-full sm:w-106">
         {productData.description}
       </p>
       <ProductSizes sizes={productData.sizes} />
