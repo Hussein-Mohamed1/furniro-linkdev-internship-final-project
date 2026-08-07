@@ -56,12 +56,12 @@ export default function SettingsPanel() {
       <SheetTrigger
         render={
           <button
-            className="fixed top-1/2 right-0 z-50 flex h-11 w-11
+            className="group fixed top-1/2 right-0 z-50 flex h-11 w-11
                  -translate-y-1/2 items-center justify-center
-                 rounded-l-lg bg-primary text-white"
+                 rounded-l-lg bg-primary text-white cursor-pointer"
             aria-label="Open customization settings"
           >
-            <span className="icon-settings text-xl" />
+            <span className="icon-settings text-xl transition-all duration-300 group-hover:rotate-90" />
           </button>
         }
       />
