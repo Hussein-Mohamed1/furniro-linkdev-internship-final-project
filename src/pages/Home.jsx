@@ -1,3 +1,5 @@
+import Inspiration from "@/components/home/inspiration/Inspiration";
+
 export default function Home() {
   return (
     <>
@@ -5,6 +7,7 @@ export default function Home() {
         <i className="icon-grid"></i>
         Home
       </div>
+      <Inspiration />
     </>
   );
 }
