@@ -1,7 +1,7 @@
 import { Outlet } from "react-router-dom";
 import NavBar from "./NavBar";
 import Footer from "./Footer";
-import SettingsPanel from "../common/SettingsPanel";
+import SettingsPanel from "../common/settings/SettingsPanel";
 
 export default function MainLayout() {
   return (
