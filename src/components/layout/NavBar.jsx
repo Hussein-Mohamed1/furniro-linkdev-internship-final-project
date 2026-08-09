@@ -14,7 +14,7 @@ export default function NavBar() {
           </Link>
         </div>
 
-        <div className="hidden flex-1 justify-center xl:flex lg:flex ">
+        <div className="hidden font-primary flex-1 justify-center xl:flex lg:flex">
           <ul className="m-0 flex list-none items-center gap-19 p-0">
             <li>
               <Link
@@ -56,23 +56,20 @@ export default function NavBar() {
           <span className="icon-search" />
           <span className="icon-heart" />
           <div className="relative cursor-pointer">
-            
             <span className="icon-cart" />
-            <span className="pointer-events-none absolute -right-2.5 -top-2 flex h-4.25 w-4.25 items-center justify-center rounded-full bg-primary text-2.75 font-semibold text-color-white opacity-0 visibility-hidden transition-opacity duration-200">
+            <span className="pointer-events-none absolute -right-2.5 -top-2 flex h-4.25 w-4.25 items-center justify-center rounded-full bg-primary text-2.75 font-semibold text-white opacity-0 visibility-hidden transition-opacity duration-200">
               0
             </span>
           </div>
-        
 
-        <div className="hidden lg:hidden md:flex sm:hidden">
-          <DropdownMenuBasic />
-        </div>
+          <div className="hidden lg:hidden md:flex sm:hidden">
+            <DropdownMenuBasic />
+          </div>
         </div>
         <div className=" lg:hidden  md:hidden sm:flex">
           <DropdownMenuBasicPHone />
         </div>
       </div>
-      
     </nav>
   );
 }

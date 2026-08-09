@@ -13,6 +13,7 @@ import ColorSelector from "./ColorSelector";
 import FontSelector from "./FontSelector";
 import { colors, fontPairs, fontSizes } from "@/data/customizationData";
 import FontSizeSelector from "./FontSizeSelector";
+import ThemeToggle from "./ThemeToggle";
 
 function applyColor(color) {
   document.documentElement.style.setProperty("--color-primary", color);
@@ -96,6 +97,9 @@ export default function SettingsPanel() {
         </SheetHeader>
 
         <div className="flex flex-col gap-7 p-5">
+          {/* Theme toggle */}
+          <ThemeToggle />
+
           {/* Primary Color selector */}
           <ColorSelector
             colors={colors}

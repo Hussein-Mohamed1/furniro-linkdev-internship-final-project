@@ -57,7 +57,7 @@
 
     /* backgrounds */
 
-    --color-background: #121212;
+    --color-main-background: #201f1f;
     --color-background-secondary: #1b1b1b;
     --color-surface: #242424;
 
@@ -88,6 +88,6 @@
 
     /* neutral */
 
-    --color-white: #ffffff;
-    --color-black: #000000;
+    --color-white: #000000;
+    --color-black: #ffffff;
 }
