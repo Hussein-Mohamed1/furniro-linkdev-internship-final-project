@@ -1,4 +1,4 @@
-import heroImage from "../../assets/images/home/hero/scandinavian-interior-mockup-wall-decal-background 1.png";
+import heroImage from "../../../assets/images/home/hero/scandinavian-interior-mockup-wall-decal-background 1.png";
 
 export default function Hero() {
   return (
