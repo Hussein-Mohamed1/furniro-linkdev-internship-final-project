@@ -267,3 +267,14 @@ export const products = [
     tags: ["Mirror", "Wall Decor"],
   },
 ];
+
+export let cartItems = [
+  {
+    id: 1,
+    productId: 1,
+    name: "Asgaard sofa",
+    price: 25000,
+    quantity: 1,
+    image: "imgs/asgaard-sofa.jpg",
+  },
+];
