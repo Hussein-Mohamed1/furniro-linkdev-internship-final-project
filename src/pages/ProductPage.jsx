@@ -1,4 +1,4 @@
-import ProductDetails from "../components/product/ProductDetails";
+import ProductDetails from "@/components/product/productDetails/ProductDetails";
 import Tabs from "../components/product/description/Tabs";
 
 export default function ProductPage() {
