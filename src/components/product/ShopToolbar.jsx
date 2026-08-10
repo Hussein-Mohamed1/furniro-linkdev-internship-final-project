@@ -26,7 +26,7 @@ export default function ShopToolbar({ resultsText }) {
         <div className="flex items-center gap-[17px]">
           <span className="text-[20px] font-normal text-black">Show</span>
           <Select defaultValue="16">
-            <SelectTrigger className="w-[55px] h-[55px] justify-center border-none bg-white text-[#9F9F9F] text-base [&>svg]:hidden">
+            <SelectTrigger className="w-[55px] h-[55px] justify-center border-none bg-white text-text-footer text-base [&>svg]:hidden">
               <SelectValue />
             </SelectTrigger>
             <SelectContent>
@@ -39,7 +39,7 @@ export default function ShopToolbar({ resultsText }) {
         <div className="flex items-center gap-[17px]">
           <span className="text-[20px] font-normal text-black">Sort by</span>
           <Select defaultValue="Default">
-            <SelectTrigger className="w-[188px] h-[55px] border-none bg-white text-[#9F9F9F] text-base">
+            <SelectTrigger className="w-[188px] h-[55px] border-none bg-white text-text-footer text-base">
               <SelectValue />
             </SelectTrigger>
             <SelectContent>
