@@ -16,7 +16,7 @@ import {
 export function DropdownMenuBasic() {
   return (
     <DropdownMenu>
-      <DropdownMenuTrigger render={<Button variant="outline">☰</Button>} />
+      <DropdownMenuTrigger render={<Button variant="ghost">☰</Button>} />
       <DropdownMenuContent>
         <DropdownMenuGroup>
           <DropdownMenuItem className="flex-1 justify-center px-0.75 py-1"><MenuLink to="/">Home</MenuLink></DropdownMenuItem>
