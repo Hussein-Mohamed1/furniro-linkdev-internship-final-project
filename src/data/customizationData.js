@@ -43,3 +43,10 @@ export const fontSizes = [
   { id: "normal", label: "Normal", value: "16px" },
   { id: "large", label: "Large", value: "18px" },
 ];
+
+export const CURRENCIES = [
+  { code: "INR", symbol: "Rs.", label: "Indian Rupee (Rs.)", rate: 1 },
+  { code: "USD", symbol: "$", label: "US Dollar ($)", rate: 0.012 },
+  { code: "EGP", symbol: "EGP", label: "Egyptian Pound (EGP)", rate: 0.58 },
+  { code: "SAR", symbol: "⃁", label: "Saudi Riyal (⃁)", rate: 0.045 },
+];

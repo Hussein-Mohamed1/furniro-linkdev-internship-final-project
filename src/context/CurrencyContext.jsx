@@ -1,12 +1,5 @@
+import { CURRENCIES } from "@/data/customizationData";
 import { createContext, useContext, useState } from "react";
-
-export const CURRENCIES = [
-  { code: "INR", symbol: "Rs.", label: "Indian Rupee (Rs.)", rate: 1 },
-  { code: "USD", symbol: "$", label: "US Dollar ($)", rate: 0.012 },
-
-  { code: "EGP", symbol: "EGP", label: "Egyptian Pound (EGP)", rate: 0.58 },
-  { code: "SAR", symbol: "⃁", label: "Saudi Riyal (⃁)", rate: 0.045 },
-];
 
 const CurrencyContext = createContext(null);
 
@@ -21,7 +14,8 @@ export function CurrencyProvider({ children }) {
   });
 
   const changeCurrency = (currencyCode) => {
-    const found = CURRENCIES.find((c) => c.code === currencyCode) || CURRENCIES[0];
+    const found =
+      CURRENCIES.find((c) => c.code === currencyCode) || CURRENCIES[0];
     setSelectedCurrency(found);
     try {
       localStorage.setItem("selectedCurrency", JSON.stringify(found));
@@ -58,7 +52,7 @@ export function useCurrency() {
     return {
       selectedCurrency: CURRENCIES[0],
       currencies: CURRENCIES,
-      changeCurrency: () => { },
+      changeCurrency: () => {},
       formatPrice: (val) =>
         `Rs. ${Number(val || 0).toLocaleString("en-US", {
           minimumFractionDigits: 2,

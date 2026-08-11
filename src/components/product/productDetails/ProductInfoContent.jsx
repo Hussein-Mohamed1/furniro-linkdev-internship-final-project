@@ -3,9 +3,11 @@ import ProductActions from "./ProductActions";
 import ProductColors from "./ProductColors";
 import ProductSizes from "./ProductSizes";
 import { useCart } from "@/hooks/useCart";
+import { useCurrency } from "@/context/CurrencyContext";
 
 export default function ProductInfoContent({ productContent }) {
   const { data: cartItems } = useCart();
+  const { formatPrice } = useCurrency();
   const cartItem = cartItems?.find(
     (item) => String(item.productId) === String(productContent.id),
   );
@@ -24,7 +26,7 @@ export default function ProductInfoContent({ productContent }) {
         )}
       </div>
       <p className="font-primary font-medium text-2xl text-text-footer mb-2.5">
-        RS. {productContent.price}
+        {formatPrice(productContent.price)}
       </p>
       <div className="flex items-center gap-4.5 mb-3.25">
         <Stars stars={productContent.stars} />

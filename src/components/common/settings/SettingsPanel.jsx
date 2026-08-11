@@ -15,6 +15,7 @@ import { colors, fontPairs, fontSizes } from "@/data/customizationData";
 import FontSizeSelector from "./FontSizeSelector";
 import CurrencySelector from "./CurrencySelector";
 import ThemeToggle from "./ThemeToggle";
+import { toast } from "sonner";
 
 function applyColor(color) {
   document.documentElement.style.setProperty("--color-primary", color);
@@ -75,6 +76,7 @@ export default function SettingsPanel() {
 
     applyFontSize(selectedSize);
     localStorage.setItem("fontSize", selectedSize);
+    toast.success("Settings saved successfully");
   };
 
   return (

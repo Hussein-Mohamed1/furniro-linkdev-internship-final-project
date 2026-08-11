@@ -5,16 +5,19 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "sonner";
 import App from "./App.jsx";
 import "./index.css";
+import { CurrencyProvider } from "./context/CurrencyContext.jsx";
 
 const queryClient = new QueryClient();
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <QueryClientProvider client={queryClient}>
-      <BrowserRouter>
-        <App />
-        <Toaster richColors position="bottom-right" />
-      </BrowserRouter>
+      <CurrencyProvider>
+        <BrowserRouter>
+          <App />
+          <Toaster richColors position="bottom-right" />
+        </BrowserRouter>
+      </CurrencyProvider>
     </QueryClientProvider>
   </StrictMode>,
 );
