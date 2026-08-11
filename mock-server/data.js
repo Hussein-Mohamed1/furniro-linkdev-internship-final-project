@@ -8,6 +8,48 @@ export const products = [
     oldPrice: 350000,
     rating: 4.5,
     reviewsCount: 5,
+    reviews: [
+      {
+        id: 1,
+        name: "fares",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 4.5,
+        date: "07 Feb 2026",
+      },
+      {
+        id: 2,
+        name: "ahmed",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 3,
+        date: "05 Jun 2026",
+      },
+      {
+        id: 3,
+        name: "sara",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 2.5,
+        date: "05 May 2026",
+      },
+      {
+        id: 4,
+        name: "yara",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 5,
+        date: "08 Jun 2026",
+      },
+      {
+        id: 5,
+        name: "jack",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 3.5,
+        date: "12 Jun 2026",
+      },
+    ],
     isNewArrival: false,
     mainImage:
       "/src/assets/images/product/product-details/product-details-main.png",
@@ -36,6 +78,13 @@ export const products = [
         value: "Sofa, Chair, Home, Shop",
       },
     ],
+    weight: "7 pounds",
+    dimension: "242 x 140 x 140 mm",
+    colorLabel: "Cream, Black",
+    descriptionImages: [
+      "/src/assets/images/product/description/sofa1.png",
+      "/src/assets/images/product/description/sofa2.png",
+    ],
   },
 
   {
@@ -44,7 +93,25 @@ export const products = [
     subtitle: "Stylish cafe chair",
     price: 15000,
     rating: 4,
-    reviewsCount: 98,
+    reviewsCount: 2,
+    reviews: [
+      {
+        id: 1,
+        name: "fares",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 4.5,
+        date: "07 Feb 2026",
+      },
+      {
+        id: 2,
+        name: "ahmed",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 3,
+        date: "05 Jun 2026",
+      },
+    ],
     isNewArrival: false,
     mainImage: "/src/assets/images/common/our-products/leviosa.jpg",
     gallery: [
@@ -70,6 +137,13 @@ export const products = [
         title: "Tags",
         value: "Chair, Cafe",
       },
+    ],
+    weight: "5 pounds",
+    dimension: "20 x 20 x 20 mm",
+    colorLabel: "Black, White",
+    descriptionImages: [
+      "/src/assets/images/product/description/sofa1.png",
+      "/src/assets/images/product/description/sofa2.png",
     ],
   },
 
@@ -107,6 +181,13 @@ export const products = [
         value: "Sofa, Living Room",
       },
     ],
+    weight: "5 pounds",
+    dimension: "100 x 100 x 100 mm",
+    colorLabel: "White, Brown",
+    descriptionImages: [
+      "/src/assets/images/product/description/sofa1.png",
+      "/src/assets/images/product/description/sofa2.png",
+    ],
   },
 
   {
@@ -115,7 +196,33 @@ export const products = [
     subtitle: "Outdoor bar table and stool",
     price: 14000,
     rating: 3.5,
-    reviewsCount: 65,
+    reviewsCount: 3,
+    reviews: [
+      {
+        id: 1,
+        name: "fares",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 4.5,
+        date: "07 Feb 2026",
+      },
+      {
+        id: 2,
+        name: "ahmed",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 3,
+        date: "05 Jun 2026",
+      },
+      {
+        id: 3,
+        name: "sara",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 2.5,
+        date: "05 May 2026",
+      },
+    ],
     isNewArrival: true,
     mainImage: "/src/assets/images/common/our-products/respira.jpg",
     gallery: [
@@ -142,6 +249,13 @@ export const products = [
         value: "Outdoor, Garden",
       },
     ],
+    weight: "5 pounds",
+    dimension: "20 x 20 x 20 mm",
+    colorLabel: "Green, Black",
+    descriptionImages: [
+      "/src/assets/images/product/description/sofa1.png",
+      "/src/assets/images/product/description/sofa2.png",
+    ],
   },
 
   {
@@ -150,7 +264,17 @@ export const products = [
     subtitle: "Night lamp",
     price: 16000,
     rating: 4.5,
-    reviewsCount: 42,
+    reviewsCount: 1,
+    reviews: [
+      {
+        id: 1,
+        name: "fares",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 4.5,
+        date: "07 Feb 2026",
+      },
+    ],
     isNewArrival: false,
     mainImage: "/src/assets/images/common/our-products/grifo.jpg",
     gallery: [
@@ -212,6 +336,13 @@ export const products = [
         value: "Mug, Kitchen",
       },
     ],
+    weight: "5 pounds",
+    dimension: "20 x 20 x 20 mm",
+    colorLabel: "Black, White",
+    descriptionImages: [
+      "/src/assets/images/product/description/sofa1.png",
+      "/src/assets/images/product/description/sofa2.png",
+    ],
   },
 
   {
@@ -221,7 +352,25 @@ export const products = [
     price: 15000,
     oldPrice: 20000,
     rating: 2.5,
-    reviewsCount: 180,
+    reviewsCount: 2,
+    reviews: [
+      {
+        id: 1,
+        name: "fares",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 4.5,
+        date: "07 Feb 2026",
+      },
+      {
+        id: 2,
+        name: "ahmed",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 3,
+        date: "05 Jun 2026",
+      },
+    ],
     isNewArrival: false,
     mainImage: "/src/assets/images/common/our-products/pingky.jpg",
     gallery: [
@@ -248,6 +397,13 @@ export const products = [
         value: "Bed, Bedroom",
       },
     ],
+    weight: "5 pounds",
+    dimension: "20 x 20 x 20 mm",
+    colorLabel: "Pink, White",
+    descriptionImages: [
+      "/src/assets/images/product/description/sofa1.png",
+      "/src/assets/images/product/description/sofa2.png",
+    ],
   },
 
   {
@@ -256,7 +412,8 @@ export const products = [
     subtitle: "Minimalist flower pot",
     price: 13000,
     rating: 3,
-    reviewsCount: 55,
+    reviewsCount: 0,
+    reviews: [],
     isNewArrival: true,
     mainImage: "/src/assets/images/common/our-products/potty.jpg",
     gallery: [
@@ -282,6 +439,13 @@ export const products = [
         title: "Tags",
         value: "Plant, Decoration",
       },
+    ],
+    weight: "5 pounds",
+    dimension: "20 x 20 x 20 mm",
+    colorLabel: "Green, Black",
+    descriptionImages: [
+      "/src/assets/images/product/description/sofa1.png",
+      "/src/assets/images/product/description/sofa2.png",
     ],
   },
 ];
