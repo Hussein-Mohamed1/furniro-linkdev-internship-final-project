@@ -20,22 +20,38 @@ export default function Footer() {
           </h4>
           <ul className="m-0 list-none p-0">
             <li className="mb-11.25">
-              <Link className="text-black no-underline" to="/">
+              <Link
+                className="text-black no-underline"
+                to="/"
+                onClick={() => window.scrollTo(0, 0)}
+              >
                 Home
               </Link>
             </li>
             <li className="mb-11.25">
-              <Link className="text-black no-underline" to="/shop">
+              <Link
+                className="text-black no-underline"
+                to="/shop"
+                onClick={() => window.scrollTo(0, 0)}
+              >
                 Shop
               </Link>
             </li>
             <li className="mb-11.25">
-              <Link className="text-black no-underline" to="/product/1">
+              <Link
+                className="text-black no-underline"
+                to="/product/1"
+                onClick={() => window.scrollTo(0, 0)}
+              >
                 About
               </Link>
             </li>
             <li className="mb-11.25">
-              <Link className="text-black no-underline" to="/cart">
+              <Link
+                className="text-black no-underline"
+                to="/cart"
+                onClick={() => window.scrollTo(0, 0)}
+              >
                 Contact
               </Link>
             </li>
