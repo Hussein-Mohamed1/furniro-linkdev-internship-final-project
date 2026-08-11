@@ -1,13 +1,13 @@
 import ProductThumbnails from "./ProductThumbnails";
 
-export default function ProductPreview() {
+export default function ProductPreview({ mainImg, gallery }) {
   return (
     <div className="flex flex-col md:flex-row gap-7.75">
-      <ProductThumbnails />
+      <ProductThumbnails gallery={gallery} />
       <div className="w-full h-full sm:w-105.75 sm:h-125 bg-background-secondary rounded-[10px]">
         <img
           className="w-full h-full object-contain sm:object-none"
-          src="/src/assets/images/product/product-details/product-details-main.png"
+          src={mainImg}
           alt="Asgaard sofa"
         ></img>
       </div>

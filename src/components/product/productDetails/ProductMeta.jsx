@@ -1,28 +1,12 @@
 import { Link } from "react-router-dom";
 import MetaItem from "./MetaItem";
-const productData = {
-  meta: [
-    {
-      title: "SKU",
-      value: "SS001",
-    },
-    {
-      title: "Category",
-      value: "Sofas",
-    },
-    {
-      title: "Tags",
-      value: "Sofa, Chair, Home, Shop",
-    },
-  ],
-};
-export default function ProductMeta() {
+export default function ProductMeta({ metaData }) {
   return (
     <>
       <hr className="mt-15 mb-10.25 h-px border-none bg-product-separator" />
 
       <div className="flex flex-col gap-3 font-primary font-normal text-base">
-        {productData.meta.map((item, index) => (
+        {metaData.map((item, index) => (
           <MetaItem key={index} title={item.title} value={item.value} />
         ))}
 
