@@ -27,6 +27,7 @@ app.listen(PORT, () => {
   console.log(`GET  /api/products`);
   console.log(`GET  /api/products?category=Sofa`);
   console.log(`GET  /api/products/:id`);
+  console.log(`POST /api/products/:id/reviews`);
   console.log(`GET  /api/cart`);
   console.log(`POST /api/cart`);
   console.log(`DELETE /api/cart/:id`);

@@ -27,3 +27,22 @@ export async function getProductById(id) {
     throw new Error(`Failed to fetch product ${id}: ${error}`);
   }
 }
+
+export async function addProductReview(id, reviewData) {
+  try {
+    const res = await fetch(`${API_URL}/${id}/reviews`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(reviewData),
+    });
+    if (!res.ok) throw new Error(`Failed to add review: ${res.status}`);
+
+    const json = await res.json();
+    return json.data;
+  } catch (error) {
+    console.log(error);
+    throw new Error(`Failed to add review: ${error}`);
+  }
+}

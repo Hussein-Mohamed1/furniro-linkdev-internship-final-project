@@ -1,5 +1,8 @@
 import { useState } from "react";
+import { useParams } from "react-router-dom";
+import { useAddProductReview } from "@/hooks/useProduct";
 import { Button } from "@/components/ui/button";
+import { Spinner } from "@/components/ui/spinner";
 import {
   Dialog,
   DialogClose,
@@ -13,12 +16,46 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Slider } from "@/components/ui/slider";
+import { toast } from "sonner";
 
 export function AddReview() {
   const [starCount, setStarCount] = useState([2.5]);
+  const [name, setName] = useState("");
+  const [reviewComment, setReviewComment] = useState("");
+  const [isOpen, setIsOpen] = useState(false);
+
+  const { productId } = useParams();
+  const { mutate: addReview, isPending } = useAddProductReview();
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    if (!name || !reviewComment) {
+      toast.error("Please fill in all the fields");
+      return;
+    }
+
+    addReview(
+      {
+        id: productId,
+        reviewData: { name, review: reviewComment, stars: starCount[0] },
+      },
+      {
+        onSuccess: () => {
+          toast.success("Review added successfully");
+          setIsOpen(false);
+          setName("");
+          setReviewComment("");
+          setStarCount([2.5]);
+        },
+        onError: () => {
+          toast.error("Failed to add review");
+        },
+      },
+    );
+  };
 
   return (
-    <Dialog>
+    <Dialog open={isOpen} onOpenChange={setIsOpen}>
       <DialogTrigger render={<Button variant="outline">Add Review</Button>} />
 
       <DialogContent className="sm:max-w-sm">
@@ -33,7 +70,13 @@ export function AddReview() {
           {/* Name */}
           <div className="flex flex-col gap-2">
             <Label htmlFor="name">Name</Label>
-            <Input id="name" name="name" placeholder="Your name" />
+            <Input
+              id="name"
+              name="name"
+              placeholder="Your name"
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+            />
           </div>
 
           {/* Rating */}
@@ -60,6 +103,8 @@ export function AddReview() {
               id="review-comment"
               name="review-comment"
               placeholder="Write your review..."
+              value={reviewComment}
+              onChange={(e) => setReviewComment(e.target.value)}
             />
           </div>
         </div>
@@ -67,7 +112,10 @@ export function AddReview() {
         <DialogFooter>
           <DialogClose render={<Button variant="outline">Cancel</Button>} />
 
-          <Button type="submit">Submit Review</Button>
+          <Button type="button" onClick={handleSubmit} disabled={isPending}>
+            {isPending && <Spinner className="mr-2" />}
+            Submit Review
+          </Button>
         </DialogFooter>
       </DialogContent>
     </Dialog>
