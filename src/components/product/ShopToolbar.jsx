@@ -8,25 +8,25 @@ import {
 
 export default function ShopToolbar({ resultsText }) {
   return (
-    <div className="w-full h-[100px] bg-[#F9F1E7] flex items-center justify-between px-[100px]">
+    <div className="w-full h-[6.25rem] bg-background-secondary flex items-center justify-between px-[6.25rem]">
       <div className="flex items-center gap-8">
         <div className="flex items-center gap-3">
-          <i className="icon-filter text-[25px] text-black"></i>
-          <span className="text-[20px] font-normal text-black">Filter</span>
+          <i className="icon-filter text-[1.5625rem] text-black"></i>
+          <span className="text-[1.25rem] font-normal text-black">Filter</span>
         </div>
         <div className="flex items-center gap-4">
-          <i className="icon-grid text-[24px] text-black cursor-pointer"></i>
-          <i className="icon-list text-[24px] text-black cursor-pointer"></i>
+          <i className="icon-grid text-[1.5rem] text-black cursor-pointer"></i>
+          <i className="icon-list text-[1.5rem] text-black cursor-pointer"></i>
         </div>
-        <span className="w-px h-[30px] bg-black/30"></span>
-        <p className="text-base text-black w-[237px]">{resultsText}</p>
+        <span className="w-px h-[1.875rem] bg-black/30"></span>
+        <p className="text-base text-black w-[14.8125rem]">{resultsText}</p>
       </div>
 
-      <div className="flex items-center gap-[29px]">
-        <div className="flex items-center gap-[17px]">
-          <span className="text-[20px] font-normal text-black">Show</span>
+      <div className="flex items-center gap-[1.8125rem]">
+        <div className="flex items-center gap-[1.0625rem]">
+          <span className="text-[1.25rem] font-normal text-black">Show</span>
           <Select defaultValue="16">
-            <SelectTrigger className="w-[55px] h-[55px] justify-center border-none bg-white text-text-footer text-base [&>svg]:hidden">
+            <SelectTrigger className="w-[3.4375rem] h-[3.4375rem] justify-center border-none bg-white text-text-footer text-base [&>svg]:hidden">
               <SelectValue />
             </SelectTrigger>
             <SelectContent>
@@ -36,10 +36,10 @@ export default function ShopToolbar({ resultsText }) {
             </SelectContent>
           </Select>
         </div>
-        <div className="flex items-center gap-[17px]">
-          <span className="text-[20px] font-normal text-black">Sort by</span>
+        <div className="flex items-center gap-[1.0625rem]">
+          <span className="text-[1.25rem] font-normal text-black">Sort by</span>
           <Select defaultValue="Default">
-            <SelectTrigger className="w-[188px] h-[55px] border-none bg-white text-text-footer text-base">
+            <SelectTrigger className="w-[11.75rem] h-[3.4375rem] border-none bg-white text-text-footer text-base">
               <SelectValue />
             </SelectTrigger>
             <SelectContent>

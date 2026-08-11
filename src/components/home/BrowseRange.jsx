@@ -11,11 +11,11 @@ export default function BrowseRange() {
   ];
 
   return (
-    <section className="text-center px-5 pt-[56px] pb-[60px]">
-      <h2 className="text-[32px] font-bold text-[#333333] mb-0">
+    <section className="text-center px-5 pt-[3.5rem] pb-[3.75rem]">
+      <h2 className="text-[2rem] font-bold text-heading mb-0">
         Browse The Range
       </h2>
-      <p className="text-[20px] font-normal text-[#666666] mb-10">
+      <p className="text-[1.25rem] font-normal text-text-gray mb-10">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit.
       </p>
 

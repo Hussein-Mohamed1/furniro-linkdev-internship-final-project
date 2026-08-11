@@ -1,31 +1,47 @@
-export default function Pagination({ currentPage, totalPages, onPageChange }) {
-  const pages = Array.from({ length: totalPages }, (_, i) => i + 1);
+import { useState } from "react";
+
+export default function Pagination({ products, itemsPerPage, children }) {
+  const [currentPage, setCurrentPage] = useState(1);
+  const totalPages = Math.ceil(products.length / itemsPerPage);
+
+  const startIndex = (currentPage - 1) * itemsPerPage;
+  const currentProducts = products.slice(startIndex, startIndex + itemsPerPage);
+
+  const start = startIndex + 1;
+  const end = Math.min(startIndex + itemsPerPage, products.length);
+  const resultsText = `Showing ${start}–${end} of ${products.length} results`;
 
   const handleNext = () => {
-    if (currentPage < totalPages) onPageChange(currentPage + 1);
+    if (currentPage < totalPages) setCurrentPage(currentPage + 1);
   };
 
+  const pages = Array.from({ length: totalPages }, (_, i) => i + 1);
+
   return (
-    <div className="flex items-center justify-center gap-[38px] mt-8">
-      {pages.map((page) => (
+    <>
+      {children(currentProducts, resultsText)}
+
+      <div className="flex items-center justify-center gap-[2.375rem] mt-8">
+        {pages.map((page) => (
+          <span
+            key={page}
+            onClick={() => setCurrentPage(page)}
+            className={`flex items-center justify-center w-[3.75rem] h-[3.75rem] rounded-[0.625rem] cursor-pointer font-normal text-[1.25rem] ${
+              currentPage === page
+                ? "bg-primary text-white"
+                : "bg-background-secondary text-text-dark"
+            }`}
+          >
+            {page}
+          </span>
+        ))}
         <span
-          key={page}
-          onClick={() => onPageChange(page)}
-          className={`flex items-center justify-center w-[60px] h-[60px] rounded-[10px] cursor-pointer font-normal text-[20px] ${
-            currentPage === page
-              ? "bg-[#B88E2F] text-white"
-              : "bg-[#F9F1E7] text-[#3a3a3a]"
-          }`}
+          onClick={handleNext}
+          className="flex items-center justify-center w-[6.125rem] h-[3.75rem] rounded-[0.625rem] bg-background-secondary text-text-dark font-light text-[1.25rem] cursor-pointer"
         >
-          {page}
+          Next
         </span>
-      ))}
-      <span
-        onClick={handleNext}
-        className="flex items-center justify-center w-[98px] h-[60px] rounded-[10px] bg-[#F9F1E7] text-[#3a3a3a] font-light text-[20px] cursor-pointer"
-      >
-        Next
-      </span>
-    </div>
+      </div>
+    </>
   );
 }
