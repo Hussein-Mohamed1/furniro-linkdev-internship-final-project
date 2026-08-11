@@ -2,8 +2,12 @@ import { Link } from "react-router-dom";
 import logo from "../../assets/images/common/logo.png";
 import { DropdownMenuBasic } from "./DropdownMenuBasic";
 import MobileSidebar from "./MobileSidebar";
+import { DropdownMenuBasicPHone } from "./DropdownMenuBasic";
+import { useCart } from "@/hooks/useCart";
 
 export default function NavBar() {
+  const { data: cartItems = [] } = useCart();
+  const cartCount = cartItems.reduce((total, item) => total + item.quantity, 0);
   return (
     <nav className="flex w-full bg-surface px-10 py-5">
       <div className="flex w-full items-center justify-between">
@@ -57,9 +61,11 @@ export default function NavBar() {
           <span className="icon-heart" />
           <div className="relative cursor-pointer">
             <span className="icon-cart" />
-            <span className="pointer-events-none absolute -right-2.5 -top-2 flex h-4.25 w-4.25 items-center justify-center rounded-full bg-primary text-2.75 font-semibold text-white opacity-0 visibility-hidden transition-opacity duration-200">
-              0
-            </span>
+            {cartCount > 0 && (
+              <span className="absolute -right-2.5 -top-2 flex h-4.5 w-4.5 items-center justify-center rounded-full bg-primary text-xs font-semibold text-white">
+                {cartCount}
+              </span>
+            )}
           </div>
 
           <div className="hidden lg:hidden md:flex sm:hidden">

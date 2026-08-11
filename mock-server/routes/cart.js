@@ -37,7 +37,11 @@ router.post("/", (req, res) => {
   );
 
   if (existingIndex !== -1) {
-    cartItems[existingIndex].quantity += Number(quantity);
+    const newQuantity = cartItems[existingIndex].quantity + Number(quantity);
+    cartItems[existingIndex].quantity = product.maxQuantity
+      ? Math.min(newQuantity, product.maxQuantity)
+      : newQuantity;
+
     return res.json({
       success: true,
       message: "Cart item quantity updated",
@@ -46,12 +50,16 @@ router.post("/", (req, res) => {
   }
 
   // Add new cart item
+  const initialQuantity = product.maxQuantity
+    ? Math.min(Number(quantity), product.maxQuantity)
+    : Number(quantity);
+
   const newItem = {
     id: cartItems.length > 0 ? Math.max(...cartItems.map((i) => i.id)) + 1 : 1,
     productId: product.id,
     name: product.name,
     price: product.price,
-    quantity: Number(quantity),
+    quantity: initialQuantity,
     image: product.mainImage,
   };
 

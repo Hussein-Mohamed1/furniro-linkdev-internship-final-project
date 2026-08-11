@@ -1,9 +1,11 @@
-import Stars from "../common/Stars";
+import Stars from "@/components/common/Stars";
 import ProductActions from "./ProductActions";
 import ProductColors from "./ProductColors";
 import ProductSizes from "./ProductSizes";
+import { useCart } from "@/hooks/useCart";
 
 const productData = {
+  id: "1",
   title: "Asgaard sofa",
   price: 25000,
   stars: 4.5,
@@ -16,11 +18,24 @@ const productData = {
 };
 
 export default function ProductInfoContent() {
+  const { data: cartItems } = useCart();
+  const cartItem = cartItems?.find(
+    (item) => String(item.productId) === String(productData.id),
+  );
+
   return (
     <div className="flex flex-col items-center text-center xl:items-start xl:text-start">
-      <h2 className="font-primary font-normal text-[2.625rem]">
-        {productData.title}
-      </h2>
+      <div className="flex flex-wrap items-center justify-center gap-4 xl:justify-start">
+        <h2 className="font-primary font-normal text-[2.625rem]">
+          {productData.title}
+        </h2>
+        {cartItem && cartItem.quantity > 0 && (
+          <div className="flex items-center gap-1.5 rounded-full bg-background-secondary px-4 py-1.5 text-sm font-medium text-primary">
+            <i className="icon-cart text-lg" />
+            <span>{cartItem.quantity} in cart</span>
+          </div>
+        )}
+      </div>
       <p className="font-primary font-medium text-2xl text-text-footer mb-2.5">
         RS. {productData.price}
       </p>
