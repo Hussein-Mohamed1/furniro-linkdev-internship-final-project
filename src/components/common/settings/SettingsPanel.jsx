@@ -13,6 +13,7 @@ import ColorSelector from "./ColorSelector";
 import FontSelector from "./FontSelector";
 import { colors, fontPairs, fontSizes } from "@/data/customizationData";
 import FontSizeSelector from "./FontSizeSelector";
+import CurrencySelector from "./CurrencySelector";
 import ThemeToggle from "./ThemeToggle";
 
 function applyColor(color) {
@@ -92,11 +93,11 @@ export default function SettingsPanel() {
       />
 
       <SheetContent className="font-primary">
-        <SheetHeader>
+        <SheetHeader className="pb-1 pt-3 px-4">
           <SheetTitle>Customization</SheetTitle>
         </SheetHeader>
 
-        <div className="flex flex-col gap-7 p-5">
+        <div className="flex flex-col gap-3.5 px-4 py-1">
           {/* Theme toggle */}
           <ThemeToggle />
 
@@ -120,9 +121,12 @@ export default function SettingsPanel() {
             selectedSize={selectedSize}
             setSelectedSize={setSelectedSize}
           />
+
+          {/* Currency selector */}
+          <CurrencySelector />
         </div>
 
-        <SheetFooter>
+        <SheetFooter className="pt-2 pb-4 px-4">
           <Button type="button" onClick={() => handleSave(selectedColor)}>
             Save changes
           </Button>
