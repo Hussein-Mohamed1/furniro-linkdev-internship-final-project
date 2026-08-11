@@ -22,7 +22,7 @@ export default function MobileSidebar() {
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
-      <SheetTrigger className="flex items-center justify-center rounded-lg border-none bg-transparent p-2 text-xl text-color-heading lg:hidden">
+      <SheetTrigger className="flex items-center justify-center rounded-lg border-none bg-transparent p-2 text-xl text-heading lg:hidden">
         <span className="icon-menu">☰</span>
       </SheetTrigger>
 
@@ -32,11 +32,11 @@ export default function MobileSidebar() {
         showCloseButton={true}
       >
         {/* Logo */}
-        <SheetHeader className="items-center border-b border-color-product-separator pb-6 pt-2">
+        <SheetHeader className="items-center border-b border-product-separator pb-6 pt-2">
           <Link
             to="/"
             onClick={() => setOpen(false)}
-            className="flex items-center gap-1 font-secondary text-2xl font-bold text-color-heading no-underline"
+            className="flex items-center gap-1 font-secondary text-2xl font-bold text-heading no-underline"
           >
             <img className="h-10 w-10" src={logo} alt="Furniro Logo" />
             Furniro
@@ -55,7 +55,7 @@ export default function MobileSidebar() {
                 className={`w-full rounded-xl px-4 py-3 text-center font-primary text-base font-medium transition-colors no-underline ${
                   isActive
                     ? "bg-primary/10 text-primary"
-                    : "text-color-heading hover:bg-color-background-secondary"
+                    : "text-heading hover:bg-primary/10"
                 }`}
               >
                 {link.label}
@@ -65,9 +65,9 @@ export default function MobileSidebar() {
         </nav>
 
         {/* Bottom actions */}
-        <SheetFooter className="gap-3 border-t border-color-product-separator pt-4">
+        <SheetFooter className="gap-3 border-t border-product-separator pt-4">
           {/* Icon row */}
-          <div className="flex items-center justify-center gap-8 text-xl text-color-heading">
+          <div className="flex items-center justify-center gap-8 text-xl text-heading">
             <span className="icon-search cursor-pointer transition-colors hover:text-primary" />
             <span className="icon-heart cursor-pointer transition-colors hover:text-primary" />
             <span className="icon-cart cursor-pointer transition-colors hover:text-primary" />
@@ -77,7 +77,7 @@ export default function MobileSidebar() {
           <Link
             to="/"
             onClick={() => setOpen(false)}
-            className="flex items-center justify-center gap-2 rounded-xl border border-color-product-separator bg-transparent px-6 py-2.5 font-primary text-sm font-medium text-color-heading no-underline transition-colors hover:bg-color-background-secondary"
+            className="flex items-center justify-center gap-2 rounded-xl border border-product-separator bg-transparent px-6 py-2.5 font-primary text-sm font-medium text-heading no-underline transition-colors hover:bg-background-secondary"
           >
             <span className="icon-login text-lg" />
             Login
