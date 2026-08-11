@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { addToCart, deleteCartItem, getCartItems } from "@/api/cartApi";
+import { addToCart, deleteCartItem, getCartItems, checkoutCart } from "@/api/cartApi";
 
 export function useCart() {
   return useQuery({
@@ -27,6 +27,20 @@ export function useRemoveFromCart() {
 
   return useMutation({
     mutationFn: (cartItemId) => deleteCartItem(cartItemId),
+
+    onSuccess: () => {
+      queryClient.invalidateQueries({
+        queryKey: ["cart"],
+      });
+    },
+  });
+}
+
+export function useCheckoutCart() {
+  const queryClient = useQueryClient();
+
+  return useMutation({
+    mutationFn: () => checkoutCart(),
 
     onSuccess: () => {
       queryClient.invalidateQueries({

@@ -85,11 +85,20 @@ router.delete("/:id", (req, res) => {
   }
 
   const removed = cartItems.splice(index, 1)[0];
-
   res.json({
     success: true,
     message: "Item removed from cart",
     data: removed,
+  });
+});
+
+// Checkout cart
+router.post("/checkout", (req, res) => {
+  cartItems.length = 0;
+
+  res.json({
+    success: true,
+    message: "Cart checked out successfully",
   });
 });
 

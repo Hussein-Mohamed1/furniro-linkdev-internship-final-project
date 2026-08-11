@@ -37,9 +37,23 @@ export async function deleteCartItem(cartItemId) {
 
     if (!res.ok) throw new Error(`Failed to delete cart item: ${res.status}`);
     const json = await res.json();
-    return json.data;
+    return json;
   } catch (error) {
     console.log(error);
-    throw new Error(`Failed to delete cart item: ${error}`);
+    throw new Error(`Failed to delete cart item ${cartItemId}: ${error}`);
+  }
+}
+
+export async function checkoutCart() {
+  try {
+    const res = await fetch(`${API_URL}/checkout`, {
+      method: "POST",
+    });
+    if (!res.ok) throw new Error(`Failed to checkout cart: ${res.status}`);
+    const json = await res.json();
+    return json;
+  } catch (error) {
+    console.log(error);
+    throw new Error(`Failed to checkout cart: ${error}`);
   }
 }

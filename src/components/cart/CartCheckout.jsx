@@ -1,7 +1,24 @@
+import { toast } from "sonner";
 import { useCurrency } from "../../context/CurrencyContext";
+import { useCheckoutCart } from "../../hooks/useCart";
+import { Spinner } from "../ui/spinner";
 
 export default function CartCheckout({ subtotal = 250000 }) {
   const { formatPrice } = useCurrency();
+  const { mutate: checkoutCart, isPending } = useCheckoutCart();
+  function handleCheckout() {
+    checkoutCart(
+      {},
+      {
+        onSuccess: () => {
+          toast.success("Cart checked out successfully");
+        },
+        onError: () => {
+          toast.error("Failed to checkout cart");
+        },
+      },
+    );
+  }
 
   return (
     <aside className="flex flex-col items-center justify-between font-primary w-full lg:w-98.25 min-h-97.5 bg-background-secondary pt-3.75 px-6 sm:px-12 lg:px-17.5 pb-8 sm:pb-10 shadow-xs rounded-2xs border ">
@@ -27,9 +44,11 @@ export default function CartCheckout({ subtotal = 250000 }) {
 
       <button
         type="button"
-        className="flex justify-center items-center w-55.5 h-14.5 mb-3.75 bg-transparent text-text-dark border border-black rounded-3xl text-base font-primary cursor-pointer transition-all duration-300 ease-in-out hover:bg-primary hover:text-white hover:border-primary active:scale-100"
+        disabled={isPending}
+        onClick={handleCheckout}
+        className="flex justify-center items-center w-55.5 h-14.5 mb-3.75 bg-transparent text-text-dark border border-black rounded-3xl text-base font-primary cursor-pointer transition-all duration-300 ease-in-out hover:bg-primary hover:text-white hover:border-primary active:scale-100 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:bg-transparent disabled:hover:text-text-dark disabled:hover:border-black"
       >
-        Check Out
+        {isPending ? <Spinner /> : "Check Out"}
       </button>
     </aside>
   );
