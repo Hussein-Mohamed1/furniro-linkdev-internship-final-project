@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import logo from "../../assets/images/common/logo.png";
 import { DropdownMenuBasic } from "./DropdownMenuBasic";
-import { DropdownMenuBasicPHone } from "./DropdownMenuBasic";
+import MobileSidebar from "./MobileSidebar";
 
 export default function NavBar() {
   return (
@@ -66,8 +66,8 @@ export default function NavBar() {
             <DropdownMenuBasic />
           </div>
         </div>
-        <div className=" lg:hidden  md:hidden sm:flex">
-          <DropdownMenuBasicPHone />
+        <div className="lg:hidden md:hidden sm:flex">
+          <MobileSidebar />
         </div>
       </div>
     </nav>

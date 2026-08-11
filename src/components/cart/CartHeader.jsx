@@ -1,23 +1,11 @@
 export default function CartHeader() {
-    return (
-        <div className="ml-auto flex h-13.75 w-204.25 items-center rounded-px bg-background-secondary py-3.75 font-primary text-[16px] font-semibold text-text-dark">
-            <span className="ml-35.5 mr-28.5">
-                Product
-            </span>
-
-            <span className="mr-34.25">
-                Price
-            </span>
-
-            <span className="mr-9">
-                Quantity
-            </span>
-
-            <span className="mr-36.555">
-                Subtotal
-            </span>
-
-            <span />
-        </div>
-    );
+  return (
+    <div className="hidden md:grid md:grid-cols-[3fr_2fr_1.5fr_2fr_0.5fr] h-13.75 w-full items-center bg-background-secondary px-0 font-primary text-base font-semibold text-text-dark rounded-px">
+      <span className="pl-28 lg:pl-32 text-left">Product</span>
+      <span className="text-center">Price</span>
+      <span className="text-center">Quantity</span>
+      <span className="text-center">Subtotal</span>
+      <span aria-hidden="true" />
+    </div>
+  );
 }
