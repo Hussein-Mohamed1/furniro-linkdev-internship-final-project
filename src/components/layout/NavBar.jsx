@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import logo from "../../assets/images/common/logo.png";
 import { DropdownMenuBasic } from "./DropdownMenuBasic";
 import MobileSidebar from "./MobileSidebar";
-import { DropdownMenuBasicPHone } from "./DropdownMenuBasic";
 import { useCart } from "@/hooks/useCart";
 
 export default function NavBar() {
