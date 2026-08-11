@@ -1,4 +1,5 @@
 import Stars from "../../common/Stars";
+import { AddReview } from "./AddReview";
 
 const reviewData = [
   {
@@ -64,10 +65,13 @@ export default function Review() {
             <p className="mt-4 text-sm leading-7 text-color-text-secondary md:text-base">
               {item.review}
             </p>
-            {!isLast && <hr className="mt-5 border-0 border-t border-color-product-separator/60" />}
+            {!isLast && (
+              <hr className="mt-5 border-0 border-t border-color-product-separator/60" />
+            )}
           </div>
         );
       })}
+      <AddReview />
     </div>
   );
 }
