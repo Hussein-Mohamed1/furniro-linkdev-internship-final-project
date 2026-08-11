@@ -9,7 +9,7 @@ export default function CartItems() {
 
   if (isPending) {
     return (
-      <section className="flex min-h-125 color-primary items-center justify-center bg-surface">
+      <section className="flex min-h-125 items-center justify-center bg-surface">
         <Spinner />
       </section>
     );

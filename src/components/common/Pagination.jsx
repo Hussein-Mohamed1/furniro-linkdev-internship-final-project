@@ -21,7 +21,7 @@ export default function Pagination({ products, itemsPerPage, children }) {
     <>
       {children(currentProducts, resultsText)}
 
-      <div className="flex items-center justify-center gap-[2.375rem] mt-8">
+      <div className="flex items-center justify-center gap-[2.375rem] mt-8 font-primary">
         {pages.map((page) => (
           <span
             key={page}

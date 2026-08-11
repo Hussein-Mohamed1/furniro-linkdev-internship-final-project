@@ -8,7 +8,7 @@ import {
 
 export default function ShopToolbar({ resultsText }) {
   return (
-    <div className="w-full h-[6.25rem] bg-background-secondary flex items-center justify-between px-[6.25rem]">
+    <div className="w-full h-[6.25rem] bg-background-secondary font-primary flex items-center justify-between px-[6.25rem]">
       <div className="flex items-center gap-8">
         <div className="flex items-center gap-3">
           <i className="icon-filter text-[1.5625rem] text-black"></i>
