@@ -3,6 +3,7 @@ import Tabs from "../components/product/description/Tabs";
 import { Spinner } from "@/components/ui/spinner";
 import { useProduct } from "@/hooks/useProduct";
 import { useParams } from "react-router-dom";
+import Breadcrumb from "@/components/BreadCrumb/breadcrumb";
 
 export default function ProductPage() {
   const { productId } = useParams();
@@ -27,6 +28,7 @@ export default function ProductPage() {
   }
   return (
     <>
+      <Breadcrumb />
       <ProductDetails product={product} />
       <Tabs
         description={product.description}
