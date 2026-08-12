@@ -10,8 +10,8 @@ export default function ProductPage() {
 
   if (isPending) {
     return (
-      <div className="flex min-h-125 items-center justify-center">
-        <Spinner />
+      <div className="flex min-h-125 items-center text-primary justify-center">
+        <Spinner className="size-20" />
       </div>
     );
   }

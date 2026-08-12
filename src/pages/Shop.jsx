@@ -15,8 +15,8 @@ export default function Shop() {
     <>
       <Banner />
       {isPending ? (
-        <div className="flex min-h-125 items-center justify-center">
-          <Spinner />
+        <div className="flex min-h-125 items-center text-primary justify-center">
+          <Spinner className="size-20" />
         </div>
       ) : isError ? (
         <div className="flex items-center justify-center py-20 text-red-500 text-xl">
