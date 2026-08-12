@@ -99,7 +99,7 @@ export default function SettingsPanel() {
           <SheetTitle>Customization</SheetTitle>
         </SheetHeader>
 
-        <div className="flex flex-col gap-3.5 px-4 py-1">
+        <div className="flex-1 overflow-y-auto flex flex-col gap-3.5 px-4 py-1">
           {/* Theme toggle */}
           <ThemeToggle />
 
