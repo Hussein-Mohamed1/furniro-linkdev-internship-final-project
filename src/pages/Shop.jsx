@@ -6,6 +6,7 @@ import Pagination from "../components/common/Pagination";
 import { useProducts } from "../hooks/useProducts";
 import { Spinner } from "@/components/ui/spinner";
 import { useSearchParams } from "react-router-dom";
+import BannerIcons from "@/components/cart/BannerIcons/BannerIcons";
 
 export default function Shop() {
   const [searchParams] = useSearchParams();
@@ -69,6 +70,7 @@ export default function Shop() {
           )}
         </Pagination>
       )}
+      <BannerIcons />
     </>
   );
 }
