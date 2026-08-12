@@ -4,11 +4,13 @@ import CartButtons from "./CartButtons";
 import CartOverlay from "./CartOverlay";
 import { Spinner } from "../ui/spinner";
 import { useCart } from "@/hooks/useCart";
+import { useCurrency } from "@/context/CurrencyContext";
 
 import asgaardSofa from "@/assets/images/common/shop-cart/Asgaard-sofa-5.png";
 
 function ShoppingCart({ isOpen, setIsCartOpen }) {
   const { data: cartItems = [], isPending } = useCart();
+  const { formatPrice } = useCurrency();
 
   if (isPending) {
     return (
@@ -50,7 +52,7 @@ function ShoppingCart({ isOpen, setIsCartOpen }) {
             <span className="text-[16px] font-normal text-black">Subtotal</span>
 
             <span className="text-base font-semibold text-primary">
-              Rs. {subtotal.toLocaleString()}.00
+              {formatPrice(subtotal)}
             </span>
           </div>
 
