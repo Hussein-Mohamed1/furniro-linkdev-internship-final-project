@@ -11,6 +11,10 @@ export default function Pagination({ products, itemsPerPage, children }) {
   const end = Math.min(startIndex + itemsPerPage, products.length);
   const resultsText = `Showing ${start}–${end} of ${products.length} results`;
 
+  const handlePrev = () => {
+    if (currentPage > 1) setCurrentPage(currentPage - 1);
+  };
+
   const handleNext = () => {
     if (currentPage < totalPages) setCurrentPage(currentPage + 1);
   };
@@ -22,6 +26,16 @@ export default function Pagination({ products, itemsPerPage, children }) {
       {children(currentProducts, resultsText)}
 
       <div className="flex items-center justify-center gap-[2.375rem] mt-8 font-primary">
+        <span
+          onClick={handlePrev}
+          className={`flex items-center justify-center px-6 min-w-[6.125rem] h-[3.75rem] rounded-[0.625rem] font-light text-[1.25rem] transition-colors ${
+            currentPage === 1
+              ? "bg-gray-200 text-gray-400 cursor-not-allowed"
+              : "bg-background-secondary text-text-dark cursor-pointer hover:bg-primary hover:text-white"
+          }`}
+        >
+          Prev
+        </span>
         {pages.map((page) => (
           <span
             key={page}
@@ -37,7 +51,11 @@ export default function Pagination({ products, itemsPerPage, children }) {
         ))}
         <span
           onClick={handleNext}
-          className="flex items-center justify-center w-[6.125rem] h-[3.75rem] rounded-[0.625rem] bg-background-secondary text-text-dark font-light text-[1.25rem] cursor-pointer"
+          className={`flex items-center justify-center px-6 min-w-[6.125rem] h-[3.75rem] rounded-[0.625rem] font-light text-[1.25rem] transition-colors ${
+            currentPage === totalPages || totalPages === 0
+              ? "bg-gray-200 text-gray-400 cursor-not-allowed"
+              : "bg-background-secondary text-text-dark cursor-pointer hover:bg-primary hover:text-white"
+          }`}
         >
           Next
         </span>
