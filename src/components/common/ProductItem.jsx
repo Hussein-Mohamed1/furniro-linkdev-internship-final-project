@@ -1,8 +1,10 @@
 import { Link } from "react-router-dom";
+import { useCurrency } from "@/context/CurrencyContext";
 
 export default function ProductItem({ product }) {
   const { id, name, subtitle, price, oldPrice, mainImage, isNewArrival } =
     product;
+  const { formatPrice } = useCurrency();
 
   const discountPercent = oldPrice
     ? Math.round(((oldPrice - price) / oldPrice) * 100)
@@ -37,11 +39,11 @@ export default function ProductItem({ product }) {
         </p>
         <div className="flex items-center gap-2 px-4 pb-4">
           <span className="font-semibold text-text-dark">
-            Rp {price.toLocaleString()}
+            {formatPrice(price)}
           </span>
           {oldPrice && (
             <span className="text-base font-normal text-old-price line-through">
-              Rp {oldPrice.toLocaleString()}
+              {formatPrice(oldPrice)}
             </span>
           )}
         </div>

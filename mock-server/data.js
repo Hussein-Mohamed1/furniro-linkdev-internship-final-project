@@ -6,41 +6,41 @@ export const products = [
     "subtitle": "Stylish cafe chair",
     "price": 250000,
     "oldPrice": 350000,
-    "rating": 4.5,
+    "rating": 3.5,
     "reviewsCount": 5,
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Faris",
+        "review": "Extremely comfortable sofa! Fits perfectly in my living room layout.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Omar",
+        "review": "Good quality fabric, but assembly took a bit longer than expected.",
         "stars": 3,
         "date": "05 Jun 2026"
       },
       {
         "id": 3,
-        "name": "sara",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Nour",
+        "review": "Cushions are firm, though color is slightly darker than pictured.",
         "stars": 2.5,
         "date": "05 May 2026"
       },
       {
         "id": 4,
-        "name": "yara",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Yasmine",
+        "review": "Absolutely magnificent couch, feels like a premium luxury lounge.",
         "stars": 5,
         "date": "08 Jun 2026"
       },
       {
         "id": 5,
-        "name": "jack",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Jack",
+        "review": "Decent seating for the price with a solid, sturdy wooden frame.",
         "stars": 3.5,
         "date": "12 Jun 2026"
       }
@@ -79,9 +79,9 @@ export const products = [
         "value": "Sofa, Chair, Home, Shop"
       }
     ],
-    "weight": "7 pounds",
+    "weight": "25 kg",
     "dimension": "242 x 140 x 140 mm",
-    "colorLabel": "Cream, Black",
+    "colorLabel": "Cream, Dark Grey",
     "descriptionImages": [
       "/src/assets/images/product/description/sofa1.png",
       "/src/assets/images/product/description/sofa2.png"
@@ -98,16 +98,16 @@ export const products = [
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Tariq",
+        "review": "Sleek and lightweight dining chair. Perfect for everyday home use.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
-        "stars": 3,
+        "name": "Laila",
+        "review": "Comfy back support and very clean Scandinavian aesthetic.",
+        "stars": 3.5,
         "date": "05 Jun 2026"
       }
     ],
@@ -143,12 +143,12 @@ export const products = [
         "value": "Chair, Cafe"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Black, White",
+    "weight": "4.5 kg",
+    "dimension": "45 x 50 x 85 cm",
+    "colorLabel": "Matte Black, Scandinavian White",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/leviosa.jpg",
+      "/src/assets/images/common/our-products/leviosa.jpg"
     ],
     "category": "Dining"
   },
@@ -158,15 +158,31 @@ export const products = [
     "subtitle": "Luxury big sofa",
     "price": 12000,
     "oldPrice": 24000,
-    "rating": 5,
-    "reviewsCount": 203,
+    "rating": 4.5,
+    "reviewsCount": 2,
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Karim",
+        "review": "Spacious and super soft lounge sofa, ideal for family film nights.",
+        "stars": 4.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 2,
+        "name": "Hana",
+        "review": "Top notch velvet upholstery with sturdy dark wooden legs.",
+        "stars": 4.5,
+        "date": "05 Jun 2026"
+      }
+    ],
     "isNewArrival": false,
     "mainImage": "/src/assets/images/common/our-products/lolito.jpg",
     "gallery": [
       "/src/assets/images/common/our-products/lolito.jpg",
       "/src/assets/images/common/our-products/leviosa.jpg",
       "/src/assets/images/common/our-products/respira.jpg",
-      "/src/assets/images/common/our-products/lolito3.jpg"
+      "/src/assets/images/common/our-products/lolito.jpg"
     ],
     "description": "Spacious luxury sofa perfect for family living rooms.",
     "sizes": [
@@ -192,12 +208,12 @@ export const products = [
         "value": "Sofa, Living Room"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "100 x 100 x 100 mm",
-    "colorLabel": "White, Brown",
+    "weight": "32 kg",
+    "dimension": "210 x 95 x 88 cm",
+    "colorLabel": "Warm Tan, Charcoal Brown",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/lolito.jpg",
+      "/src/assets/images/common/our-products/lolito.jpg"
     ],
     "category": "Living"
   },
@@ -211,22 +227,22 @@ export const products = [
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Ziad",
+        "review": "Weatherproof material holds up great outdoors on our patio during rain.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Salma",
+        "review": "Sturdy bar stool height, though the seat cushion could be a bit thicker.",
         "stars": 3,
         "date": "05 Jun 2026"
       },
       {
         "id": 3,
-        "name": "sara",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Maya",
+        "review": "The assembly instructions were slightly confusing, but good overall.",
         "stars": 2.5,
         "date": "05 May 2026"
       }
@@ -266,12 +282,12 @@ export const products = [
         "value": "Outdoor, Garden"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Green, Black",
+    "weight": "12 kg",
+    "dimension": "120 x 60 x 105 cm",
+    "colorLabel": "Forest Green, Ebony",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/respira.jpg",
+      "/src/assets/images/common/our-products/respira.jpg"
     ],
     "category": "Dining"
   },
@@ -285,8 +301,8 @@ export const products = [
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Lucas",
+        "review": "Creates a wonderful warm ambient glow for bedtime reading.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       }
@@ -324,15 +340,45 @@ export const products = [
         "value": "Lamp, Bedroom"
       }
     ],
-    "category": "Bedroom"
+    "category": "Bedroom",
+    "weight": "1.2 kg",
+    "dimension": "18 x 18 x 35 cm",
+    "colorLabel": "Warm Brass, Soft White",
+    "descriptionImages": [
+      "/src/assets/images/common/our-products/grifo.jpg",
+      "/src/assets/images/common/our-products/grifo.jpg"
+    ]
   },
   {
     "id": 6,
     "name": "Muggo",
     "subtitle": "Small mug",
     "price": 11000,
-    "rating": 4,
-    "reviewsCount": 30,
+    "rating": 3.5,
+    "reviewsCount": 3,
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Ethan",
+        "review": "Keeps my morning espresso hot for a long time. Great ergonomic grip!",
+        "stars": 4.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 2,
+        "name": "Sophia",
+        "review": "Slightly smaller capacity than I hoped for, but beautiful ceramic glaze.",
+        "stars": 2.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 3,
+        "name": "Adam",
+        "review": "Durable build quality, completely dishwasher and microwave safe.",
+        "stars": 4,
+        "date": "05 Jun 2026"
+      }
+    ],
     "isNewArrival": true,
     "mainImage": "/src/assets/images/common/our-products/muggo.jpg",
     "gallery": [
@@ -367,12 +413,12 @@ export const products = [
         "value": "Mug, Kitchen"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Black, White",
+    "weight": "0.4 kg",
+    "dimension": "10 x 8 x 12 cm",
+    "colorLabel": "Terracotta, Midnight Black",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/muggo.jpg",
+      "/src/assets/images/common/our-products/muggo.jpg"
     ],
     "category": "Dining"
   },
@@ -382,21 +428,21 @@ export const products = [
     "subtitle": "Cute bed set",
     "price": 15000,
     "oldPrice": 20000,
-    "rating": 2.5,
+    "rating": 4,
     "reviewsCount": 2,
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Olivia",
+        "review": "Silky smooth cotton bed linen. Very gentle on skin and washes well!",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
-        "stars": 3,
+        "name": "Daniel",
+        "review": "Breathable fabric and cute pastel color tone for bedroom decor.",
+        "stars": 3.5,
         "date": "05 Jun 2026"
       }
     ],
@@ -432,12 +478,12 @@ export const products = [
         "value": "Bed, Bedroom"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Pink, White",
+    "weight": "3.0 kg",
+    "dimension": "200 x 160 x 30 cm",
+    "colorLabel": "Pastel Pink, Milk White",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/pingky.jpg",
+      "/src/assets/images/common/our-products/pingky.jpg"
     ],
     "category": "Bedroom"
   },
@@ -447,8 +493,23 @@ export const products = [
     "subtitle": "Minimalist flower pot",
     "price": 13000,
     "rating": 3,
-    "reviewsCount": 0,
-    "reviews": [],
+    "reviewsCount": 2,
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Chloe",
+        "review": "Charming ceramic planter pot for indoor house plants.",
+        "stars": 3.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 2,
+        "name": "Leo",
+        "review": "Looks elegant, though be sure to place a tray underneath for water drainage.",
+        "stars": 2.5,
+        "date": "05 Jun 2026"
+      }
+    ],
     "isNewArrival": true,
     "mainImage": "/src/assets/images/common/our-products/potty.jpg",
     "gallery": [
@@ -481,12 +542,12 @@ export const products = [
         "value": "Plant, Decoration"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Green, Black",
+    "weight": "2.1 kg",
+    "dimension": "25 x 25 x 28 cm",
+    "colorLabel": "Sage Green, Sandy Beige",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/potty.jpg",
+      "/src/assets/images/common/our-products/potty.jpg"
     ],
     "category": "Living"
   },
@@ -496,41 +557,41 @@ export const products = [
     "subtitle": "Stylish cafe chair",
     "price": 250000,
     "oldPrice": 350000,
-    "rating": 4.5,
+    "rating": 3.5,
     "reviewsCount": 5,
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Hamza",
+        "review": "Extremely comfortable sofa! Fits perfectly in my living room layout.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Mariam",
+        "review": "Good quality fabric, but assembly took a bit longer than expected.",
         "stars": 3,
         "date": "05 Jun 2026"
       },
       {
         "id": 3,
-        "name": "sara",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Dina",
+        "review": "Cushions are firm, though color is slightly darker than pictured.",
         "stars": 2.5,
         "date": "05 May 2026"
       },
       {
         "id": 4,
-        "name": "yara",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Sami",
+        "review": "Absolutely magnificent couch, feels like a premium luxury lounge.",
         "stars": 5,
         "date": "08 Jun 2026"
       },
       {
         "id": 5,
-        "name": "jack",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Oliver",
+        "review": "Decent seating for the price with a solid, sturdy wooden frame.",
         "stars": 3.5,
         "date": "12 Jun 2026"
       }
@@ -569,9 +630,9 @@ export const products = [
         "value": "Sofa, Chair, Home, Shop"
       }
     ],
-    "weight": "7 pounds",
+    "weight": "25 kg",
     "dimension": "242 x 140 x 140 mm",
-    "colorLabel": "Cream, Black",
+    "colorLabel": "Cream, Dark Grey",
     "descriptionImages": [
       "/src/assets/images/product/description/sofa1.png",
       "/src/assets/images/product/description/sofa2.png"
@@ -588,16 +649,16 @@ export const products = [
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Rami",
+        "review": "Sleek and lightweight dining chair. Perfect for everyday home use.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
-        "stars": 3,
+        "name": "Jana",
+        "review": "Comfy back support and very clean Scandinavian aesthetic.",
+        "stars": 3.5,
         "date": "05 Jun 2026"
       }
     ],
@@ -633,12 +694,12 @@ export const products = [
         "value": "Chair, Cafe"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Black, White",
+    "weight": "4.5 kg",
+    "dimension": "45 x 50 x 85 cm",
+    "colorLabel": "Matte Black, Scandinavian White",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/leviosa.jpg",
+      "/src/assets/images/common/our-products/leviosa.jpg"
     ],
     "category": "Dining"
   },
@@ -648,15 +709,31 @@ export const products = [
     "subtitle": "Luxury big sofa",
     "price": 12000,
     "oldPrice": 24000,
-    "rating": 5,
-    "reviewsCount": 203,
+    "rating": 4.5,
+    "reviewsCount": 2,
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Amir",
+        "review": "Spacious and super soft lounge sofa, ideal for family film nights.",
+        "stars": 4.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 2,
+        "name": "Nadia",
+        "review": "Top notch velvet upholstery with sturdy dark wooden legs.",
+        "stars": 4.5,
+        "date": "05 Jun 2026"
+      }
+    ],
     "isNewArrival": false,
     "mainImage": "/src/assets/images/common/our-products/lolito.jpg",
     "gallery": [
       "/src/assets/images/common/our-products/lolito.jpg",
       "/src/assets/images/common/our-products/leviosa.jpg",
       "/src/assets/images/common/our-products/respira.jpg",
-      "/src/assets/images/common/our-products/lolito3.jpg"
+      "/src/assets/images/common/our-products/lolito.jpg"
     ],
     "description": "Spacious luxury sofa perfect for family living rooms.",
     "sizes": [
@@ -682,12 +759,12 @@ export const products = [
         "value": "Sofa, Living Room"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "100 x 100 x 100 mm",
-    "colorLabel": "White, Brown",
+    "weight": "32 kg",
+    "dimension": "210 x 95 x 88 cm",
+    "colorLabel": "Warm Tan, Charcoal Brown",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/lolito.jpg",
+      "/src/assets/images/common/our-products/lolito.jpg"
     ],
     "category": "Living"
   },
@@ -701,22 +778,22 @@ export const products = [
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Hassan",
+        "review": "Weatherproof material holds up great outdoors on our patio during rain.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Zeina",
+        "review": "Sturdy bar stool height, though the seat cushion could be a bit thicker.",
         "stars": 3,
         "date": "05 Jun 2026"
       },
       {
         "id": 3,
-        "name": "sara",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Malak",
+        "review": "The assembly instructions were slightly confusing, but good overall.",
         "stars": 2.5,
         "date": "05 May 2026"
       }
@@ -756,12 +833,12 @@ export const products = [
         "value": "Outdoor, Garden"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Green, Black",
+    "weight": "12 kg",
+    "dimension": "120 x 60 x 105 cm",
+    "colorLabel": "Forest Green, Ebony",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/respira.jpg",
+      "/src/assets/images/common/our-products/respira.jpg"
     ],
     "category": "Dining"
   },
@@ -775,8 +852,8 @@ export const products = [
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Benjamin",
+        "review": "Creates a wonderful warm ambient glow for bedtime reading.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       }
@@ -814,15 +891,45 @@ export const products = [
         "value": "Lamp, Bedroom"
       }
     ],
-    "category": "Bedroom"
+    "category": "Bedroom",
+    "weight": "1.2 kg",
+    "dimension": "18 x 18 x 35 cm",
+    "colorLabel": "Warm Brass, Soft White",
+    "descriptionImages": [
+      "/src/assets/images/common/our-products/grifo.jpg",
+      "/src/assets/images/common/our-products/grifo.jpg"
+    ]
   },
   {
     "id": 14,
     "name": "Muggo",
     "subtitle": "Small mug",
     "price": 11000,
-    "rating": 4,
-    "reviewsCount": 30,
+    "rating": 3.5,
+    "reviewsCount": 3,
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Henry",
+        "review": "Keeps my morning espresso hot for a long time. Great ergonomic grip!",
+        "stars": 4.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 2,
+        "name": "Grace",
+        "review": "Slightly smaller capacity than I hoped for, but beautiful ceramic glaze.",
+        "stars": 2.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 3,
+        "name": "Samuel",
+        "review": "Durable build quality, completely dishwasher and microwave safe.",
+        "stars": 4,
+        "date": "05 Jun 2026"
+      }
+    ],
     "isNewArrival": true,
     "mainImage": "/src/assets/images/common/our-products/muggo.jpg",
     "gallery": [
@@ -857,12 +964,12 @@ export const products = [
         "value": "Mug, Kitchen"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Black, White",
+    "weight": "0.4 kg",
+    "dimension": "10 x 8 x 12 cm",
+    "colorLabel": "Terracotta, Midnight Black",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/muggo.jpg",
+      "/src/assets/images/common/our-products/muggo.jpg"
     ],
     "category": "Dining"
   },
@@ -872,21 +979,21 @@ export const products = [
     "subtitle": "Cute bed set",
     "price": 15000,
     "oldPrice": 20000,
-    "rating": 2.5,
+    "rating": 4,
     "reviewsCount": 2,
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Amelia",
+        "review": "Silky smooth cotton bed linen. Very gentle on skin and washes well!",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
-        "stars": 3,
+        "name": "Sebastian",
+        "review": "Breathable fabric and cute pastel color tone for bedroom decor.",
+        "stars": 3.5,
         "date": "05 Jun 2026"
       }
     ],
@@ -922,12 +1029,12 @@ export const products = [
         "value": "Bed, Bedroom"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Pink, White",
+    "weight": "3.0 kg",
+    "dimension": "200 x 160 x 30 cm",
+    "colorLabel": "Pastel Pink, Milk White",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/pingky.jpg",
+      "/src/assets/images/common/our-products/pingky.jpg"
     ],
     "category": "Bedroom"
   },
@@ -937,8 +1044,23 @@ export const products = [
     "subtitle": "Minimalist flower pot",
     "price": 13000,
     "rating": 3,
-    "reviewsCount": 0,
-    "reviews": [],
+    "reviewsCount": 2,
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Charlotte",
+        "review": "Charming ceramic planter pot for indoor house plants.",
+        "stars": 3.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 2,
+        "name": "William",
+        "review": "Looks elegant, though be sure to place a tray underneath for water drainage.",
+        "stars": 2.5,
+        "date": "05 Jun 2026"
+      }
+    ],
     "isNewArrival": true,
     "mainImage": "/src/assets/images/common/our-products/potty.jpg",
     "gallery": [
@@ -971,12 +1093,12 @@ export const products = [
         "value": "Plant, Decoration"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Green, Black",
+    "weight": "2.1 kg",
+    "dimension": "25 x 25 x 28 cm",
+    "colorLabel": "Sage Green, Sandy Beige",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/potty.jpg",
+      "/src/assets/images/common/our-products/potty.jpg"
     ],
     "category": "Living"
   },
@@ -986,41 +1108,41 @@ export const products = [
     "subtitle": "Stylish cafe chair",
     "price": 250000,
     "oldPrice": 350000,
-    "rating": 4.5,
+    "rating": 3.5,
     "reviewsCount": 5,
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Youssef",
+        "review": "Extremely comfortable sofa! Fits perfectly in my living room layout.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Heba",
+        "review": "Good quality fabric, but assembly took a bit longer than expected.",
         "stars": 3,
         "date": "05 Jun 2026"
       },
       {
         "id": 3,
-        "name": "sara",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Reem",
+        "review": "Cushions are firm, though color is slightly darker than pictured.",
         "stars": 2.5,
         "date": "05 May 2026"
       },
       {
         "id": 4,
-        "name": "yara",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Karem",
+        "review": "Absolutely magnificent couch, feels like a premium luxury lounge.",
         "stars": 5,
         "date": "08 Jun 2026"
       },
       {
         "id": 5,
-        "name": "jack",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Alexander",
+        "review": "Decent seating for the price with a solid, sturdy wooden frame.",
         "stars": 3.5,
         "date": "12 Jun 2026"
       }
@@ -1059,9 +1181,9 @@ export const products = [
         "value": "Sofa, Chair, Home, Shop"
       }
     ],
-    "weight": "7 pounds",
+    "weight": "25 kg",
     "dimension": "242 x 140 x 140 mm",
-    "colorLabel": "Cream, Black",
+    "colorLabel": "Cream, Dark Grey",
     "descriptionImages": [
       "/src/assets/images/product/description/sofa1.png",
       "/src/assets/images/product/description/sofa2.png"
@@ -1078,16 +1200,16 @@ export const products = [
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Tamer",
+        "review": "Sleek and lightweight dining chair. Perfect for everyday home use.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
-        "stars": 3,
+        "name": "Farah",
+        "review": "Comfy back support and very clean Scandinavian aesthetic.",
+        "stars": 3.5,
         "date": "05 Jun 2026"
       }
     ],
@@ -1123,12 +1245,12 @@ export const products = [
         "value": "Chair, Cafe"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Black, White",
+    "weight": "4.5 kg",
+    "dimension": "45 x 50 x 85 cm",
+    "colorLabel": "Matte Black, Scandinavian White",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/leviosa.jpg",
+      "/src/assets/images/common/our-products/leviosa.jpg"
     ],
     "category": "Dining"
   },
@@ -1138,15 +1260,31 @@ export const products = [
     "subtitle": "Luxury big sofa",
     "price": 12000,
     "oldPrice": 24000,
-    "rating": 5,
-    "reviewsCount": 203,
+    "rating": 4.5,
+    "reviewsCount": 2,
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Mostafa",
+        "review": "Spacious and super soft lounge sofa, ideal for family film nights.",
+        "stars": 4.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 2,
+        "name": "Aya",
+        "review": "Top notch velvet upholstery with sturdy dark wooden legs.",
+        "stars": 4.5,
+        "date": "05 Jun 2026"
+      }
+    ],
     "isNewArrival": false,
     "mainImage": "/src/assets/images/common/our-products/lolito.jpg",
     "gallery": [
       "/src/assets/images/common/our-products/lolito.jpg",
       "/src/assets/images/common/our-products/leviosa.jpg",
       "/src/assets/images/common/our-products/respira.jpg",
-      "/src/assets/images/common/our-products/lolito3.jpg"
+      "/src/assets/images/common/our-products/lolito.jpg"
     ],
     "description": "Spacious luxury sofa perfect for family living rooms.",
     "sizes": [
@@ -1172,12 +1310,12 @@ export const products = [
         "value": "Sofa, Living Room"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "100 x 100 x 100 mm",
-    "colorLabel": "White, Brown",
+    "weight": "32 kg",
+    "dimension": "210 x 95 x 88 cm",
+    "colorLabel": "Warm Tan, Charcoal Brown",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/lolito.jpg",
+      "/src/assets/images/common/our-products/lolito.jpg"
     ],
     "category": "Living"
   },
@@ -1191,22 +1329,22 @@ export const products = [
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Wael",
+        "review": "Weatherproof material holds up great outdoors on our patio during rain.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Rania",
+        "review": "Sturdy bar stool height, though the seat cushion could be a bit thicker.",
         "stars": 3,
         "date": "05 Jun 2026"
       },
       {
         "id": 3,
-        "name": "sara",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Lina",
+        "review": "The assembly instructions were slightly confusing, but good overall.",
         "stars": 2.5,
         "date": "05 May 2026"
       }
@@ -1246,12 +1384,12 @@ export const products = [
         "value": "Outdoor, Garden"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Green, Black",
+    "weight": "12 kg",
+    "dimension": "120 x 60 x 105 cm",
+    "colorLabel": "Forest Green, Ebony",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/respira.jpg",
+      "/src/assets/images/common/our-products/respira.jpg"
     ],
     "category": "Dining"
   },
@@ -1265,8 +1403,8 @@ export const products = [
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Gabriel",
+        "review": "Creates a wonderful warm ambient glow for bedtime reading.",
         "stars": 4.5,
         "date": "07 Feb 2026"
       }
@@ -1304,15 +1442,45 @@ export const products = [
         "value": "Lamp, Bedroom"
       }
     ],
-    "category": "Bedroom"
+    "category": "Bedroom",
+    "weight": "1.2 kg",
+    "dimension": "18 x 18 x 35 cm",
+    "colorLabel": "Warm Brass, Soft White",
+    "descriptionImages": [
+      "/src/assets/images/common/our-products/grifo.jpg",
+      "/src/assets/images/common/our-products/grifo.jpg"
+    ]
   },
   {
     "id": 22,
     "name": "Muggo",
     "subtitle": "Small mug",
     "price": 11000,
-    "rating": 4,
-    "reviewsCount": 30,
+    "rating": 3.5,
+    "reviewsCount": 3,
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Mia",
+        "review": "Keeps my morning espresso hot for a long time. Great ergonomic grip!",
+        "stars": 4.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 2,
+        "name": "Harper",
+        "review": "Slightly smaller capacity than I hoped for, but beautiful ceramic glaze.",
+        "stars": 2.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 3,
+        "name": "Evelyn",
+        "review": "Durable build quality, completely dishwasher and microwave safe.",
+        "stars": 4,
+        "date": "05 Jun 2026"
+      }
+    ],
     "isNewArrival": true,
     "mainImage": "/src/assets/images/common/our-products/muggo.jpg",
     "gallery": [
@@ -1347,12 +1515,12 @@ export const products = [
         "value": "Mug, Kitchen"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Black, White",
+    "weight": "0.4 kg",
+    "dimension": "10 x 8 x 12 cm",
+    "colorLabel": "Terracotta, Midnight Black",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/muggo.jpg",
+      "/src/assets/images/common/our-products/muggo.jpg"
     ],
     "category": "Dining"
   },
@@ -1362,21 +1530,21 @@ export const products = [
     "subtitle": "Cute bed set",
     "price": 15000,
     "oldPrice": 20000,
-    "rating": 2.5,
+    "rating": 4,
     "reviewsCount": 2,
     "reviews": [
       {
         "id": 1,
-        "name": "fares",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
+        "name": "Ella",
+        "review": "Silky smooth cotton bed linen. Very gentle on skin and washes well!",
         "stars": 4.5,
         "date": "07 Feb 2026"
       },
       {
         "id": 2,
-        "name": "ahmed",
-        "review": "It is the best item in the world and I like the way it matches my other living room furniture.",
-        "stars": 3,
+        "name": "Jackson",
+        "review": "Breathable fabric and cute pastel color tone for bedroom decor.",
+        "stars": 3.5,
         "date": "05 Jun 2026"
       }
     ],
@@ -1412,12 +1580,12 @@ export const products = [
         "value": "Bed, Bedroom"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Pink, White",
+    "weight": "3.0 kg",
+    "dimension": "200 x 160 x 30 cm",
+    "colorLabel": "Pastel Pink, Milk White",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/pingky.jpg",
+      "/src/assets/images/common/our-products/pingky.jpg"
     ],
     "category": "Bedroom"
   },
@@ -1427,8 +1595,23 @@ export const products = [
     "subtitle": "Minimalist flower pot",
     "price": 13000,
     "rating": 3,
-    "reviewsCount": 0,
-    "reviews": [],
+    "reviewsCount": 2,
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Avery",
+        "review": "Charming ceramic planter pot for indoor house plants.",
+        "stars": 3.5,
+        "date": "07 Feb 2026"
+      },
+      {
+        "id": 2,
+        "name": "Mason",
+        "review": "Looks elegant, though be sure to place a tray underneath for water drainage.",
+        "stars": 2.5,
+        "date": "05 Jun 2026"
+      }
+    ],
     "isNewArrival": true,
     "mainImage": "/src/assets/images/common/our-products/potty.jpg",
     "gallery": [
@@ -1461,12 +1644,12 @@ export const products = [
         "value": "Plant, Decoration"
       }
     ],
-    "weight": "5 pounds",
-    "dimension": "20 x 20 x 20 mm",
-    "colorLabel": "Green, Black",
+    "weight": "2.1 kg",
+    "dimension": "25 x 25 x 28 cm",
+    "colorLabel": "Sage Green, Sandy Beige",
     "descriptionImages": [
-      "/src/assets/images/product/description/sofa1.png",
-      "/src/assets/images/product/description/sofa2.png"
+      "/src/assets/images/common/our-products/potty.jpg",
+      "/src/assets/images/common/our-products/potty.jpg"
     ],
     "category": "Living"
   }

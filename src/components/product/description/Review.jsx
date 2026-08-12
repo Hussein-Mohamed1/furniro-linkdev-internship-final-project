@@ -26,7 +26,7 @@ export default function Review({ reviews = [] }) {
             )}
           </div>
         );
-      })}
+      }).reverse()}
       <AddReview />
     </div>
   );
