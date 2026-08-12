@@ -2,8 +2,8 @@ import { Link } from "react-router-dom";
 
 export default function Footer() {
   return (
-    <footer className="w-full font-primary bg-surface px-5 py-15 pb-5 md:px-10 lg:px-20">
-      <hr className="my-12.5 h-px border-0 bg-cart-border" />
+    <footer className="w-full font-primary bg-surface px-5 pb-9.5 md:px-10 lg:px-20">
+      <hr className="mb-12.5 h-px border-0 bg-cart-border" />
       <div className="mx-auto flex w-full max-w-[90%] flex-wrap justify-between gap- 36">
         <div className="flex flex-col">
           <h3 className="mb-12.5 text-2xl font-bold">Funiro.</h3>

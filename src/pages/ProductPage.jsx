@@ -28,7 +28,7 @@ export default function ProductPage() {
   }
   return (
     <>
-      <Breadcrumb />
+      <Breadcrumb name={product.name} />
       <ProductDetails product={product} />
       <Tabs
         description={product.description}

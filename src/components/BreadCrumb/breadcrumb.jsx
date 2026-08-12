@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 
-function Breadcrumb() {
+function Breadcrumb({ name }) {
   return (
     <div
       className="
@@ -35,10 +35,7 @@ function Breadcrumb() {
         Home
       </Link>
 
-      <ChevronRight
-        size={16}
-        className="mx-3 text-black"
-      />
+      <ChevronRight size={16} className="mx-3 text-black" />
 
       <Link
         to="/shop"
@@ -55,10 +52,7 @@ function Breadcrumb() {
         Shop
       </Link>
 
-      <ChevronRight
-        size={16}
-        className="mr-6 text-black"
-      />
+      <ChevronRight size={16} className="mr-6 text-black" />
 
       <span
         className="
@@ -84,7 +78,7 @@ function Breadcrumb() {
           md:text-base
         "
       >
-        Asgaard sofa
+        {name}
       </span>
     </div>
   );
