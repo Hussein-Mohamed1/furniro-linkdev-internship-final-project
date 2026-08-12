@@ -16,66 +16,83 @@ export default function Hero() {
               absolute
               top-1/2
               -translate-y-1/2
-              right-[58px]
-              w-[643px]
-              min-h-[443px]
+
+
+              
+              right-4
+
+              w-51.25
+              min-h-57.5
+
+              xl:w-160.75
+              
+
               rounded-[10px]
               bg-[#fff3e3]
 
-              max-[900px]:w-[350px]
-              max-[900px]:min-h-[376px]
+              sm:right-6
+              sm:w-65
+              sm:min-h-67.5
 
-              max-[776px]:w-[300px]
-              max-[776px]:min-h-[315px]
+              md:right-8
+              md:w-75
+              md:min-h-75
 
-              max-[660px]:left-1/2
-              max-[660px]:right-auto
-              max-[660px]:-translate-x-1/2
-              max-[660px]:w-[250px]
-              max-[660px]:min-h-[250px]
+              lg:w-125
 
-              max-[520px]:w-[207px]
-              max-[520px]:min-h-[178px]
+              max-md:left-1/2
+              max-md:right-auto
+              max-md:-translate-x-1/2
 
-              max-[375px]:w-[155px]
-              max-[375px]:min-h-[145px]
+              max-[480px]:min-h-0
+              
             "
           >
             <div
               className="
-                pt-[62px]
-                pr-[43px]
-                pb-[37px]
-                pl-[39px]
+                p-5
+                font-[Poppins]
+                
+                
 
-                max-[900px]:p-[20px]
-                max-[776px]:p-[15px]
-                max-[660px]:p-[10px]
-                max-[520px]:pt-[8px]
-                max-[520px]:pr-[10px]
-                max-[520px]:pb-[10px]
-                max-[520px]:pl-[10px]
-                max-[375px]:pt-[6px]
-                max-[375px]:pr-[12px]
-                max-[375px]:pb-[10px]
-                max-[375px]:pl-[8px]
+                sm:p-7
+
+                md:p-7.5
+
+                lg:p-6
+
+                xl:pt-15.5
+                xl:pr-10.75
+                xl:pb-9.25
+                xl:pl-9.75
+
+                max-[480px]:p-4
+
+                
               "
             >
               <div>
                 <p
                   className="
-                    mb-[4px]
-                    text-[16px]
+                    mb-1
+                    text-sm
+                    mt-2.5
                     font-semibold
                     tracking-[3px]
                     text-[#333333]
 
-                    max-[900px]:text-[14px]
-                    max-[776px]:text-[12px]
-                    max-[660px]:text-[10px]
-                    max-[660px]:text-center
-                    max-[520px]:text-[8px]
-                    max-[375px]:text-[6px]
+                    sm:text-[10px]
+                    md:text-xs
+                    lg:text-smxl:text-base
+
+                    xl:font-semibold
+                    xl:text-base
+
+
+                    max-md:text-center
+                    max-[480px]:text-[9px]
+                    max-[480px]:mt-1.25
+                    max-[480px]:mb-0
                   "
                 >
                   New Arrival
@@ -83,25 +100,36 @@ export default function Hero() {
 
                 <p
                   className="
-                    mt-[4px]
-                    mb-[14px]
-                    text-[52px]
+                    text-[15px]
+                    leading-5
                     font-bold
-                    leading-[65px]
                     text-primary
+                    pb-1.25
+                    mt-1.5     
 
-                    max-[900px]:text-[35px]
-                    max-[900px]:leading-[57px]
-                    max-[776px]:text-[30px]
-                    max-[660px]:text-[25px]
-                    max-[660px]:leading-[40px]
-                    max-[660px]:text-center
-                    max-[520px]:text-[17px]
-                    max-[520px]:leading-[20px]
-                    max-[520px]:pb-[5px]
-                    max-[375px]:text-[15px]
-                    max-[375px]:leading-[18px]
-                  "
+                    sm:text-[25px]
+                    sm:leading-8
+                    sm:mt-1.5
+
+                    md:text-3xl
+                    md:leading-10
+
+                    lg:text-[35px]
+                    lg:leading-14
+
+                    xl:text-[52px]
+                    xl:leading-16.25
+                    xl:mb-3.5
+                    xl:mt-1
+
+                    2xl:text-[52px]
+
+                    md:text-left
+                    max-md:text-center
+                    max-[480px]:mt-0
+                    
+                    
+                    "
                 >
                   Discover Our
                   <br />
@@ -110,24 +138,30 @@ export default function Hero() {
 
                 <p
                   className="
-                    mb-[2px]
-                    text-[18px]
+                    mt-1.25
+                    text-[10px]
                     font-medium
-                    leading-[24px]
+                    leading-3.25
                     text-[#333333]
 
-                    max-[900px]:text-[15px]
-                    max-[776px]:text-[14px]
-                    max-[660px]:text-[12px]
-                    max-[660px]:leading-[20px]
-                    max-[660px]:text-center
-                    max-[660px]:mt-[-5px]
-                    max-[660px]:mb-[20px]
-                    max-[520px]:text-[10px]
-                    max-[520px]:leading-[13px]
-                    max-[375px]:text-[8px]
-                    max-[375px]:leading-[10px]
-                    max-[375px]:mb-[10px]
+                    sm:text-xs
+                    sm:leading-5
+
+                    md:text-sm
+                    md:leading-5
+
+                    lg:text-[15px]
+                    lg:leading-6
+
+                    xl:text-lg
+                    xl:leading-6
+                    xl:font-500
+
+                    max-md:text-center
+                    max-[480px]:text-[8px]
+                    max-[480px]:hidden
+
+                    
                   "
                 >
                   Lorem ipsum dolor sit amet, consectetur adipiscing elit.
@@ -137,26 +171,34 @@ export default function Hero() {
 
               <div
                 className="
-                  w-[222px]
-                  h-[74px]
-                  mt-[46px]
+                  
+                  h-8
+                  mt-4
                   bg-primary
 
-                  max-[900px]:w-[150px]
-                  max-[900px]:h-[50px]
+                  sm:w-28
+                  sm:h-10
+                  sm:mt-4
 
-                  max-[776px]:w-[130px]
-                  max-[776px]:h-[45px]
-                  max-[776px]:mt-[15px]
+                  md:w-32.5
+                  md:h-11.25
+                  md:mt-5
 
-                  max-[660px]:h-[35px]
-                  max-[660px]:mt-[10px]
-                  max-[660px]:mx-auto
+                  lg:w-37.5
+                  lg:h-12.5
+                  lg:mt-6
 
-                  max-[520px]:h-[30px]
+                  xl:w-55.5
+                  xl:h-18.5
+                  xl:mt-11.5
 
-                  max-[375px]:w-[80px]
-                  max-[375px]:h-[25px]
+                  max-md:mx-auto
+                  max-[480px]:mt-1
+                  
+                  
+                  
+                  max-[480px]:h-6.25
+                  max-[480px]:w-25
                 "
               >
                 <button
@@ -166,15 +208,16 @@ export default function Hero() {
                     border-none
                     bg-primary
                     cursor-pointer
-                    text-[16px]
+                    text-2.75
                     font-bold
                     text-white
 
-                    max-[900px]:text-[14px]
-                    max-[776px]:text-[12px]
-                    max-[660px]:text-[10px]
-                    max-[520px]:text-[8px]
-                    max-[375px]:text-[7px]
+                    sm:text-[10px]
+                    md:text-xs
+                    lg:text-sm
+                    xl:text-base
+
+                    max-[480px]:text-[10px]
                   "
                 >
                   BUY NOW

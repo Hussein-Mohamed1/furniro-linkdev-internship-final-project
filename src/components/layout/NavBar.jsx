@@ -3,7 +3,7 @@ import logo from "../../assets/images/common/logo.png";
 import { DropdownMenuBasic } from "./DropdownMenuBasic";
 import { DropdownMenuBasicPHone } from "./DropdownMenuBasic";
 
-export default function NavBar() {
+export default function NavBar({ setIsCartOpen }) {
   return (
     <nav className="flex w-full bg-surface px-10 py-5">
       <div className="flex w-full items-center justify-between">
@@ -24,6 +24,7 @@ export default function NavBar() {
                 Home
               </Link>
             </li>
+
             <li>
               <Link
                 className="text-base font-medium leading-6 text-black no-underline"
@@ -32,6 +33,7 @@ export default function NavBar() {
                 Shop
               </Link>
             </li>
+
             <li>
               <Link
                 className="text-base font-medium leading-6 text-black no-underline"
@@ -40,6 +42,7 @@ export default function NavBar() {
                 About
               </Link>
             </li>
+
             <li>
               <Link
                 className="text-base font-medium leading-6 text-black no-underline"
@@ -51,12 +54,17 @@ export default function NavBar() {
           </ul>
         </div>
 
-        <div className=" items-center gap-11.25 text-2xl text-black hidden md:flex lg:flex">
+        <div className="items-center gap-11.25 text-2xl text-black hidden md:flex lg:flex">
           <span className="icon-login" />
           <span className="icon-search" />
           <span className="icon-heart" />
-          <div className="relative cursor-pointer">
+
+          <div
+            className="relative cursor-pointer"
+            onClick={() => setIsCartOpen(true)}
+          >
             <span className="icon-cart" />
+
             <span className="pointer-events-none absolute -right-2.5 -top-2 flex h-4.25 w-4.25 items-center justify-center rounded-full bg-primary text-2.75 font-semibold text-white opacity-0 visibility-hidden transition-opacity duration-200">
               0
             </span>
@@ -66,7 +74,8 @@ export default function NavBar() {
             <DropdownMenuBasic />
           </div>
         </div>
-        <div className=" lg:hidden  md:hidden sm:flex">
+
+        <div className="lg:hidden md:hidden sm:flex">
           <DropdownMenuBasicPHone />
         </div>
       </div>

@@ -1,6 +1,6 @@
 const API_URL = "http://localhost:3001/api/cart";
 
-export async function getCartItems() {
+export async function getCartItems() { //import it in shoppingcart
   const res = await fetch(API_URL);
   if (!res.ok) throw new Error(`Failed to fetch cart: ${res.status}`);
 

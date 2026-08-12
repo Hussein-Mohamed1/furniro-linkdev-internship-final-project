@@ -4,12 +4,19 @@ import Shop from "../pages/Shop";
 import ProductPage from "../pages/ProductPage";
 import Cart from "../pages/Cart";
 import MainLayout from "../components/layout/MainLayout";
-export default function AppRouter() {
+
+export default function AppRouter({ setIsCartOpen }) {
   return (
     <Routes>
-      <Route path="/" element={<MainLayout />}>
+      <Route
+        path="/"
+        element={<MainLayout setIsCartOpen={setIsCartOpen} />}
+      >
         <Route index element={<Home />} />
-        <Route path="/product" element={<Navigate to="/product/1" replace />} />
+        <Route
+          path="/product"
+          element={<Navigate to="/product/1" replace />}
+        />
         <Route path="product/:productId" element={<ProductPage />} />
         <Route path="shop" element={<Shop />} />
         <Route path="cart" element={<Cart />} />
@@ -17,3 +24,4 @@ export default function AppRouter() {
     </Routes>
   );
 }
+
