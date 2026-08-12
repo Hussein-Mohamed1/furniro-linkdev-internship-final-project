@@ -11,7 +11,7 @@ export default function BrowseRange() {
   ];
 
   return (
-    <section className="text-center px-5 pt-[3.5rem] pb-[3.75rem]">
+    <section className="text-center font-primary px-5 pt-[3.5rem] pb-[3.75rem]">
       <h2 className="text-[2rem] font-bold text-heading mb-0">
         Browse The Range
       </h2>

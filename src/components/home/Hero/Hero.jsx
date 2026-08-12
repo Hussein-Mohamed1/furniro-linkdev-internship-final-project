@@ -1,8 +1,9 @@
+import { Link } from "react-router-dom";
 import heroImage from "../../../assets/images/home/hero/scandinavian-interior-mockup-wall-decal-background 1.png";
 
 export default function Hero() {
   return (
-    <section className="hero-section">
+    <section className="hero-section font-primary">
       <div className="hero-section-container relative w-full">
         <div className="hero-section-bg relative w-full">
           <img
@@ -51,7 +52,6 @@ export default function Hero() {
             <div
               className="
                 p-5
-                font-[Poppins]
                 
                 
 
@@ -100,7 +100,7 @@ export default function Hero() {
 
                 <p
                   className="
-                    text-[15px]
+                    text-base
                     leading-5
                     font-bold
                     text-primary
@@ -164,8 +164,8 @@ export default function Hero() {
                     
                   "
                 >
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                  Ut elit tellus, luctus nec ullamcorper mattis.
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut
+                  elit tellus, luctus nec ullamcorper mattis.
                 </p>
               </div>
 
@@ -201,27 +201,29 @@ export default function Hero() {
                   max-[480px]:w-25
                 "
               >
-                <button
-                  className="
-                    w-full
-                    h-full
-                    border-none
-                    bg-primary
-                    cursor-pointer
-                    text-2.75
-                    font-bold
-                    text-white
-
-                    sm:text-[10px]
-                    md:text-xs
-                    lg:text-sm
-                    xl:text-base
-
-                    max-[480px]:text-[10px]
+                <Link to="/shop">
+                  <button
+                    className="
+                  w-full
+                  h-full
+                  border-none
+                  bg-primary
+                  cursor-pointer
+                  text-2.75
+                  font-bold
+                  text-white
+                  
+                  sm:text-[10px]
+                  md:text-xs
+                  lg:text-sm
+                  xl:text-base
+                  
+                  max-[480px]:text-[10px]
                   "
-                >
-                  BUY NOW
-                </button>
+                  >
+                    BUY NOW
+                  </button>
+                </Link>
               </div>
             </div>
           </div>
