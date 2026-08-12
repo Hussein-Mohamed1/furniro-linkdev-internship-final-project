@@ -4,7 +4,7 @@ import { DropdownMenuBasic } from "./DropdownMenuBasic";
 import MobileSidebar from "./MobileSidebar";
 import { useCart } from "@/hooks/useCart";
 
-export default function NavBar() {
+export default function NavBar({ setIsCartOpen }) {
   const { data: cartItems = [] } = useCart();
   const cartCount = cartItems.reduce((total, item) => total + item.quantity, 0);
   return (
@@ -27,6 +27,7 @@ export default function NavBar() {
                 Home
               </Link>
             </li>
+
             <li>
               <Link
                 className="text-base font-medium leading-6 text-black no-underline"
@@ -35,6 +36,7 @@ export default function NavBar() {
                 Shop
               </Link>
             </li>
+
             <li>
               <Link
                 className="text-base font-medium leading-6 text-black no-underline"
@@ -43,6 +45,7 @@ export default function NavBar() {
                 About
               </Link>
             </li>
+
             <li>
               <Link
                 className="text-base font-medium leading-6 text-black no-underline"
@@ -54,11 +57,15 @@ export default function NavBar() {
           </ul>
         </div>
 
-        <div className=" items-center gap-11.25 text-2xl text-black hidden md:flex lg:flex">
+        <div className="items-center gap-11.25 text-2xl text-black hidden md:flex lg:flex">
           <span className="icon-login" />
           <span className="icon-search" />
           <span className="icon-heart" />
-          <div className="relative cursor-pointer">
+
+          <div
+            className="relative cursor-pointer"
+            onClick={() => setIsCartOpen(true)}
+          >
             <span className="icon-cart" />
             {cartCount > 0 && (
               <span className="absolute -right-2.5 -top-2 flex h-4.5 w-4.5 items-center justify-center rounded-full bg-primary text-xs font-semibold text-white">

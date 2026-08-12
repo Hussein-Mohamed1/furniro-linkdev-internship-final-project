@@ -1,0 +1,40 @@
+function CartItem({ product, onDelete }) {
+  return (
+    <div className="flex items-center gap-8 pt-10.5">
+      <img
+        src={product.image}
+        alt={product.name}
+        className="h-25 w-25 rounded-[6px] object-fill"
+      />
+
+      <div className="flex flex-col gap-1">
+        <span className="text-[16px] font-normal text-black">
+          {product.name}
+        </span>
+
+        <div className="flex items-center gap-3.75">
+          <span className="text-base text-black">
+            {product.quantity}
+          </span>
+
+          <span className="text-xs text-black">
+            X
+          </span>
+
+          <span className="text-xs font-medium text-primary">
+            Rs. {Number(product.price).toLocaleString()}.00
+          </span>
+        </div>
+      </div>
+
+      <span
+        className="icon-del-item ml-auto cursor-pointer text-xl text-[#9F9F9F]"
+        onClick={() => onDelete(product.id)}
+      >
+        
+      </span>
+    </div>
+  );
+}
+
+export default CartItem;

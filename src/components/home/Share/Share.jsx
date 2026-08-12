@@ -11,43 +11,43 @@ import img45 from "../../../assets/images/home/share-your-setup/Rectangle 45.png
 function Share() {
   return (
     <section className="w-full">
-      <div className="mt-[67px] text-center">
-        <p className="text-[20px] font-semibold leading-[150%] text-[#616161]">
+      <div className="mt-16.75 text-center">
+        <p className="text-xl font-semibold leading-[150%] text-[#616161]">
           Share your setup with
         </p>
 
-        <p className="mt-[8px] text-[40px] font-bold leading-[120%] text-[#3A3A3A] max-[467px]:text-[20px]">
+        <p className="mt-2 text-[40px] font-bold leading-[120%] text-[#3A3A3A]">
           #FuniroFurniture
         </p>
       </div>
 
-      <div className="flex justify-center max-[1400px]:relative max-[1400px]:flex-col max-[1400px]:items-center max-[1400px]:gap-[20px]">
-        <div className="flex flex-col gap-[13px] pr-[16px] max-[1400px]:items-center max-[1400px]:pr-0">
-          <div className="flex max-[1400px]:flex max-[1400px]:flex-wrap max-[1400px]:justify-center max-[1400px]:gap-[10px]">
+      <div className="flex justify-center max-xl:relative max-xl:flex-col max-xl:items-center max-xl:gap-5">
+        <div className="flex flex-col gap-3.25 pr-4 max-xl:items-center max-xl:pr-0">
+          <div className="flex xl:flex max-xl:flex-wrap max-xl:justify-center max-xl:gap-2.5">
             <img
               src={img36}
               alt=""
-              className="h-[382px] pr-[16px] max-[1400px]:p-0"
+              className="h-95.5 pr-4 max-xl:p-0"
             />
 
             <img
               src={img38}
               alt=""
-                className="w-[451px] pt-[70px]  max-[1400px]:p-0"
+                className="w-112.75 pt-17.5 max-xl:p-0"
             />
           </div>
 
-          <div className="flex max-[1400px]:flex max-[1400px]:flex-wrap max-[1400px]:justify-center max-[1400px]:gap-[10px]">
+          <div className="flex max-xl:flex max-xl:flex-wrap max-xl:justify-center max-xl:gap-2.5">
             <img
               src={img37}
               alt=""
-              className="pr-[16px] max-[1400px]:p-0"
+              className="pr-4 max-xl:p-0"
             />
 
             <img
               src={img39}
               alt=""
-              className="pb-[80px] max-[1400px]:p-0"
+              className="pb-20 max-xl:p-0"
             />
           </div>
         </div>
@@ -56,36 +56,36 @@ function Share() {
           <img
             src={img40}
             alt=""
-            className="pr-[16px] max-[1400px]:p-0"
+            className="pr-4 max-xl:p-0"
           />
         </div>
 
-        <div className="flex flex-col gap-[13px] max-[1400px]:items-center max-[1400px]:pr-0">
-          <div className="flex max-[1400px]:flex max-[1400px]:flex-wrap max-[1400px]:justify-center max-[1400px]:gap-[10px]">
+        <div className="flex flex-col gap-3.25 max-xl:items-center max-xl:pr-0">
+          <div className="flex max-xl:flex max-xl:flex-wrap max-xl:justify-center max-xl:gap-2.5">
             <img
               src={img43}
               alt=""
-              className="w-[290px] pt-[85px] pr-[16px] max-[1400px]:p-0"
+              className="w-72.5 pt-21.25 pr-4 max-xl:p-0"
             />
 
             <img
               src={img45}
               alt=""
-              className="max-[1400px]:p-0"
+              className="max-xl:p-0"
             />
           </div>
 
-          <div className="flex max-[1400px]:flex max-[1400px]:flex-wrap max-[1400px]:justify-center max-[1400px]:gap-[10px]">
+          <div className="flex max-xl:flex max-xl:flex-wrap max-xl:justify-center max-xl:gap-2.5">
             <img
               src={img41}
               alt=""
-              className="pr-[16px] max-[1400px]:p-0"
+              className="pr-4 max-xl:p-0"
             />
 
             <img
               src={img44}
               alt=""
-              className="pb-[46px] max-[1400px]:p-0"
+              className="pb-11.5 max-xl:p-0"
             />
           </div>
         </div>
