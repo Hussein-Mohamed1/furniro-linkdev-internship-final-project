@@ -41,7 +41,7 @@ export default function Tabs({
           })}
         </div>
       </div>
-      <div className="flex-1 pt-8">
+      <div className="flex-1 pt-8 p-10">
         {activeTab === "description" && (
           <Description description={description} images={images} />
         )}
