@@ -16,9 +16,10 @@ export default function CartItem({ item }) {
   const {
     id,
     productId,
-    name = "Asgaard sofa",
-    price = 250000,
-    quantity = 1,
+    name ,
+    price ,
+    quantity ,
+    maxQuantity = 10,
     image,
   } = item;
 
@@ -31,12 +32,15 @@ export default function CartItem({ item }) {
 
   const handleQuantityChange = (e) => {
     const val = e.target.value.replace(/[^0-9]/g, "");
-    setLocalQty(val);
-    if (val !== "") {
-      const parsed = parseInt(val, 10);
-      if (parsed >= 1) {
-        updateQuantity({ cartItemId: id, quantity: parsed });
-      }
+    if (val === "") {
+      setLocalQty("");
+      return;
+    }
+    const parsed = parseInt(val, 10);
+    if (!isNaN(parsed) && parsed >= 1) {
+      const finalQty = Math.min(parsed, maxQuantity);
+      setLocalQty(finalQty.toString());
+      updateQuantity({ cartItemId: id, quantity: finalQty });
     }
   };
 
