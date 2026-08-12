@@ -1531,14 +1531,4 @@ export const products = [
   },
 ];
 
-export let cartItems = [
-  {
-    id: 1,
-    productId: 1,
-    name: "Asgaard sofa",
-    price: 250000,
-    quantity: 1,
-    image:
-      "/src/assets/images/product/product-details/product-details-main.png",
-  },
-];
+export let cartItems = [];

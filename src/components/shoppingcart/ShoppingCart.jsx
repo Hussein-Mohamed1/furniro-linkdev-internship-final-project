@@ -58,7 +58,7 @@ function ShoppingCart({ isOpen, setIsCartOpen }) {
 
           <hr className="-ml-6.75 -mr-10 h-px border-none bg-text-footer" />
 
-          <CartButtons />
+          <CartButtons setIsCartOpen={setIsCartOpen} />
         </div>
       </div>
     </div>
