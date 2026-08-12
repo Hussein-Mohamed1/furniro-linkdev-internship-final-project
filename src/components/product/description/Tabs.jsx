@@ -10,14 +10,13 @@ export default function Tabs({
   dimension,
   color,
   reviews,
-  reviewsCount,
 }) {
   const [activeTab, setActiveTab] = useState("description");
 
   const tabs = [
     { key: "description", label: "Description", count: null },
     { key: "additional", label: "Additional Information", count: null },
-    { key: "reviews", label: "Reviews", count: reviewsCount ?? null },
+    { key: "reviews", label: "Reviews", count: reviews?.length },
   ];
 
   return (

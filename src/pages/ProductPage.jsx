@@ -35,7 +35,6 @@ export default function ProductPage() {
         dimension={product.dimension}
         color={product.colorLabel}
         reviews={product.reviews}
-        reviewsCount={product.reviewsCount}
       />
     </>
   );

@@ -7,7 +7,7 @@ function ProductInfo({ product }) {
     title: product.name,
     price: product.price,
     stars: product.rating,
-    reviewsCount: product.reviewsCount,
+    reviewsCount: product.reviews.length,
     description: product.description,
     sizes: product.sizes,
     colors: product.colors,

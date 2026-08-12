@@ -7,7 +7,6 @@ export const products = [
     price: 250000,
     oldPrice: 350000,
     rating: 4.5,
-    reviewsCount: 5,
     reviews: [
       {
         id: 1,
@@ -93,7 +92,6 @@ export const products = [
     subtitle: "Stylish cafe chair",
     price: 15000,
     rating: 4,
-    reviewsCount: 2,
     reviews: [
       {
         id: 1,
@@ -154,7 +152,16 @@ export const products = [
     price: 12000,
     oldPrice: 24000,
     rating: 5,
-    reviewsCount: 203,
+    reviews: [
+      {
+        id: 1,
+        name: "fares",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 5,
+        date: "07 Feb 2026",
+      },
+    ],
     isNewArrival: false,
     mainImage: "/src/assets/images/common/our-products/lolito.jpg",
     gallery: [
@@ -196,7 +203,6 @@ export const products = [
     subtitle: "Outdoor bar table and stool",
     price: 14000,
     rating: 3.5,
-    reviewsCount: 3,
     reviews: [
       {
         id: 1,
@@ -264,7 +270,6 @@ export const products = [
     subtitle: "Night lamp",
     price: 16000,
     rating: 4.5,
-    reviewsCount: 1,
     reviews: [
       {
         id: 1,
@@ -309,7 +314,16 @@ export const products = [
     subtitle: "Small mug",
     price: 11000,
     rating: 4,
-    reviewsCount: 30,
+    reviews: [
+      {
+        id: 1,
+        name: "fares",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 4.5,
+        date: "07 Feb 2026",
+      },
+    ],
     isNewArrival: true,
     mainImage: "/src/assets/images/common/our-products/muggo.jpg",
     gallery: [
@@ -352,7 +366,6 @@ export const products = [
     price: 15000,
     oldPrice: 20000,
     rating: 2.5,
-    reviewsCount: 2,
     reviews: [
       {
         id: 1,
@@ -412,7 +425,6 @@ export const products = [
     subtitle: "Minimalist flower pot",
     price: 13000,
     rating: 3,
-    reviewsCount: 0,
     reviews: [],
     isNewArrival: true,
     mainImage: "/src/assets/images/common/our-products/potty.jpg",
@@ -456,7 +468,6 @@ export const products = [
     price: 250000,
     oldPrice: 350000,
     rating: 4.5,
-    reviewsCount: 5,
     reviews: [
       {
         id: 1,
@@ -542,7 +553,6 @@ export const products = [
     subtitle: "Stylish cafe chair",
     price: 15000,
     rating: 4,
-    reviewsCount: 2,
     reviews: [
       {
         id: 1,
@@ -603,7 +613,16 @@ export const products = [
     price: 12000,
     oldPrice: 24000,
     rating: 5,
-    reviewsCount: 203,
+    reviews: [
+      {
+        id: 1,
+        name: "fares",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 5,
+        date: "07 Feb 2026",
+      },
+    ],
     isNewArrival: false,
     mainImage: "/src/assets/images/common/our-products/lolito.jpg",
     gallery: [
@@ -645,7 +664,6 @@ export const products = [
     subtitle: "Outdoor bar table and stool",
     price: 14000,
     rating: 3.5,
-    reviewsCount: 3,
     reviews: [
       {
         id: 1,
@@ -713,7 +731,6 @@ export const products = [
     subtitle: "Night lamp",
     price: 16000,
     rating: 4.5,
-    reviewsCount: 1,
     reviews: [
       {
         id: 1,
@@ -758,7 +775,16 @@ export const products = [
     subtitle: "Small mug",
     price: 11000,
     rating: 4,
-    reviewsCount: 30,
+    reviews: [
+      {
+        id: 1,
+        name: "fares",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 4.5,
+        date: "07 Feb 2026",
+      },
+    ],
     isNewArrival: true,
     mainImage: "/src/assets/images/common/our-products/muggo.jpg",
     gallery: [
@@ -801,7 +827,6 @@ export const products = [
     price: 15000,
     oldPrice: 20000,
     rating: 2.5,
-    reviewsCount: 2,
     reviews: [
       {
         id: 1,
@@ -861,7 +886,6 @@ export const products = [
     subtitle: "Minimalist flower pot",
     price: 13000,
     rating: 3,
-    reviewsCount: 0,
     reviews: [],
     isNewArrival: true,
     mainImage: "/src/assets/images/common/our-products/potty.jpg",
@@ -905,7 +929,6 @@ export const products = [
     price: 250000,
     oldPrice: 350000,
     rating: 4.5,
-    reviewsCount: 5,
     reviews: [
       {
         id: 1,
@@ -991,7 +1014,6 @@ export const products = [
     subtitle: "Stylish cafe chair",
     price: 15000,
     rating: 4,
-    reviewsCount: 2,
     reviews: [
       {
         id: 1,
@@ -1052,7 +1074,16 @@ export const products = [
     price: 12000,
     oldPrice: 24000,
     rating: 5,
-    reviewsCount: 203,
+    reviews: [
+      {
+        id: 1,
+        name: "fares",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 5,
+        date: "07 Feb 2026",
+      },
+    ],
     isNewArrival: false,
     mainImage: "/src/assets/images/common/our-products/lolito.jpg",
     gallery: [
@@ -1094,7 +1125,6 @@ export const products = [
     subtitle: "Outdoor bar table and stool",
     price: 14000,
     rating: 3.5,
-    reviewsCount: 3,
     reviews: [
       {
         id: 1,
@@ -1162,7 +1192,6 @@ export const products = [
     subtitle: "Night lamp",
     price: 16000,
     rating: 4.5,
-    reviewsCount: 1,
     reviews: [
       {
         id: 1,
@@ -1207,7 +1236,16 @@ export const products = [
     subtitle: "Small mug",
     price: 11000,
     rating: 4,
-    reviewsCount: 30,
+    reviews: [
+      {
+        id: 1,
+        name: "fares",
+        review:
+          "It is the best item in the world and I like the way it matches my other living room furniture.",
+        stars: 4,
+        date: "07 Feb 2026",
+      },
+    ],
     isNewArrival: true,
     mainImage: "/src/assets/images/common/our-products/muggo.jpg",
     gallery: [
@@ -1250,7 +1288,6 @@ export const products = [
     price: 15000,
     oldPrice: 20000,
     rating: 2.5,
-    reviewsCount: 2,
     reviews: [
       {
         id: 1,
@@ -1310,7 +1347,6 @@ export const products = [
     subtitle: "Minimalist flower pot",
     price: 13000,
     rating: 3,
-    reviewsCount: 0,
     reviews: [],
     isNewArrival: true,
     mainImage: "/src/assets/images/common/our-products/potty.jpg",

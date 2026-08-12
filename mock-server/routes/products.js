@@ -80,10 +80,10 @@ router.post("/:id/reviews", (req, res) => {
   };
 
   product.reviews.push(newReview);
-  product.reviewsCount = product.reviews.length;
+  const reviewsCount = product.reviews.length;
 
   const totalStars = product.reviews.reduce((sum, r) => sum + r.stars, 0);
-  const averageRating = totalStars / product.reviewsCount;
+  const averageRating = totalStars / reviewsCount;
   product.rating = Math.round(averageRating * 2) / 2;
 
   res.json({
