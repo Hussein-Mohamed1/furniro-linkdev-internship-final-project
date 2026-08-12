@@ -1,5 +1,4 @@
 import { useState } from "react";
-
 export default function Pagination({ products, itemsPerPage, children }) {
   const [currentPage, setCurrentPage] = useState(1);
   const totalPages = Math.ceil(products.length / itemsPerPage);
@@ -10,13 +9,21 @@ export default function Pagination({ products, itemsPerPage, children }) {
   const start = startIndex + 1;
   const end = Math.min(startIndex + itemsPerPage, products.length);
   const resultsText = `Showing ${start}–${end} of ${products.length} results`;
+  const changePage = (page) => {
+    setCurrentPage(page);
+
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  };
 
   const handlePrev = () => {
-    if (currentPage > 1) setCurrentPage(currentPage - 1);
+    if (currentPage > 1) changePage(currentPage - 1);
   };
 
   const handleNext = () => {
-    if (currentPage < totalPages) setCurrentPage(currentPage + 1);
+    if (currentPage < totalPages) changePage(currentPage + 1);
   };
 
   const pages = Array.from({ length: totalPages }, (_, i) => i + 1);
@@ -39,7 +46,7 @@ export default function Pagination({ products, itemsPerPage, children }) {
         {pages.map((page) => (
           <span
             key={page}
-            onClick={() => setCurrentPage(page)}
+            onClick={() => changePage(page)}
             className={`flex items-center justify-center w-[3.75rem] h-[3.75rem] rounded-[0.625rem] cursor-pointer font-normal text-[1.25rem] ${
               currentPage === page
                 ? "bg-primary text-white"
