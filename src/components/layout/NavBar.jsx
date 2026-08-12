@@ -42,7 +42,7 @@ export default function NavBar({ setIsCartOpen }) {
                 className="text-base font-medium leading-6 text-black no-underline"
                 to="/product/1"
               >
-                About
+                details
               </Link>
             </li>
 
@@ -51,7 +51,7 @@ export default function NavBar({ setIsCartOpen }) {
                 className="text-base font-medium leading-6 text-black no-underline"
                 to="/cart"
               >
-                Contact
+                Cart
               </Link>
             </li>
           </ul>
@@ -79,7 +79,7 @@ export default function NavBar({ setIsCartOpen }) {
           </div>
         </div>
         <div className="lg:hidden md:hidden sm:flex">
-          <MobileSidebar />
+          <MobileSidebar cartCount={cartCount} setIsCartOpen={setIsCartOpen} />
         </div>
       </div>
     </nav>

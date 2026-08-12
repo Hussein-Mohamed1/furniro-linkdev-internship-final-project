@@ -6,7 +6,7 @@ import defaultSofaImg from "../../assets/images/product/product-details/product-
 
 export default function CartItem({ item }) {
   const { formatPrice } = useCurrency();
-  const removeMutation = useRemoveFromCart();
+  const { mutate: removeItem, isPending } = useRemoveFromCart();
 
   if (!item) return null;
 
@@ -21,14 +21,11 @@ export default function CartItem({ item }) {
   const itemSubtotal = Number(price) * Number(quantity);
   const imageSrc = image || defaultSofaImg;
 
-  const handleRemove = async () => {
-    try {
-      await removeMutation.mutateAsync(id);
-
-      toast.success("Item removed from cart");
-    } catch (error) {
-      toast.error("Failed to remove item");
-    }
+  const handleRemove = () => {
+    removeItem(id, {
+      onSuccess: () => toast.success("Item removed from cart"),
+      onError: () => toast.error("Failed to remove item"),
+    });
   };
 
   const handleImgError = (e) => {
@@ -72,11 +69,11 @@ export default function CartItem({ item }) {
           <button
             type="button"
             onClick={handleRemove}
-            disabled={removeMutation.isPending}
+            disabled={isPending}
             className="cursor-pointer border-none bg-transparent text-xl text-primary transition-opacity duration-200 hover:opacity-70 disabled:cursor-not-allowed disabled:opacity-50"
             aria-label="Remove item"
           >
-            {removeMutation.isPending ? (
+            {isPending ? (
               <span className="inline-block size-5 animate-spin rounded-full border-2 border-primary/30 border-t-primary" />
             ) : (
               <span className="icon-trush text-primary" />
@@ -106,11 +103,11 @@ export default function CartItem({ item }) {
           <button
             type="button"
             onClick={handleRemove}
-            disabled={removeMutation.isPending}
+            disabled={isPending}
             className="p-2 text-primary hover:opacity-70 disabled:opacity-50"
             aria-label="Remove item"
           >
-            {removeMutation.isPending ? (
+            {isPending ? (
               <span className="inline-block size-5 animate-spin rounded-full border-2 border-primary/30 border-t-primary" />
             ) : (
               <span className="icon-trush text-xl text-primary" />

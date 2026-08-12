@@ -1,4 +1,14 @@
-function CartItem({ product, onDelete }) {
+import { useRemoveFromCart } from "@/hooks/useCart";
+import { toast } from "sonner";
+
+function CartItem({ product }) {
+  const { mutate: removeItem, isPending } = useRemoveFromCart();
+  const handleRemove = () => {
+    removeItem(product.id, {
+      onSuccess: () => toast.success("Item removed from cart"),
+      onError: () => toast.error("Failed to remove item"),
+    });
+  };
   return (
     <div className="flex items-center gap-8 pt-10.5">
       <img
@@ -13,13 +23,9 @@ function CartItem({ product, onDelete }) {
         </span>
 
         <div className="flex items-center gap-3.75">
-          <span className="text-base text-black">
-            {product.quantity}
-          </span>
+          <span className="text-base text-black">{product.quantity}</span>
 
-          <span className="text-xs text-black">
-            X
-          </span>
+          <span className="text-xs text-black">X</span>
 
           <span className="text-xs font-medium text-primary">
             Rs. {Number(product.price).toLocaleString()}.00
@@ -28,11 +34,10 @@ function CartItem({ product, onDelete }) {
       </div>
 
       <span
-        className="icon-del-item ml-auto cursor-pointer text-xl text-[#9F9F9F]"
-        onClick={() => onDelete(product.id)}
-      >
-        
-      </span>
+        className="icon-del-item ml-auto cursor-pointer text-xl text-text-footer"
+        onClick={handleRemove}
+        disabled={isPending}
+      ></span>
     </div>
   );
 }

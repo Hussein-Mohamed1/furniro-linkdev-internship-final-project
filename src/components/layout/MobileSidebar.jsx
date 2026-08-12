@@ -12,11 +12,11 @@ import {
 const navLinks = [
   { to: "/", label: "Home" },
   { to: "/shop", label: "Shop" },
-  { to: "/product/1", label: "About" },
-  { to: "/cart", label: "Contact" },
+  { to: "/product/1", label: "details" },
+  { to: "/cart", label: "Cart" },
 ];
 
-export default function MobileSidebar() {
+export default function MobileSidebar({ cartCount, setIsCartOpen }) {
   const location = useLocation();
   const [open, setOpen] = useState(false);
 
@@ -70,7 +70,18 @@ export default function MobileSidebar() {
           <div className="flex items-center justify-center gap-8 text-xl text-heading">
             <span className="icon-search cursor-pointer transition-colors hover:text-primary" />
             <span className="icon-heart cursor-pointer transition-colors hover:text-primary" />
-            <span className="icon-cart cursor-pointer transition-colors hover:text-primary" />
+
+            <div
+              className="relative cursor-pointer"
+              onClick={() => setIsCartOpen(true)}
+            >
+              <span className="icon-cart" />
+              {cartCount > 0 && (
+                <span className="absolute -right-2.5 -top-2 flex h-4.5 w-4.5 items-center justify-center rounded-full bg-primary text-xs font-semibold text-white">
+                  {cartCount}
+                </span>
+              )}
+            </div>
           </div>
 
           {/* Login button */}

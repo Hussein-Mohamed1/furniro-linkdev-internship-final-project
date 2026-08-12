@@ -6,7 +6,7 @@ export default function ProductPreview({ mainImg, gallery }) {
       <ProductThumbnails gallery={gallery} />
       <div className="w-full h-full sm:w-105.75 sm:h-125 bg-background-secondary rounded-[10px]">
         <img
-          className="w-full h-full object-contain sm:object-none"
+          className="w-full h-full object-fill"
           src={mainImg}
           alt="Asgaard sofa"
         ></img>

@@ -8,10 +8,10 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <Inspiration />
-      <Share />
       <BrowseRange />
       <OurProducts />
+      <Inspiration />
+      <Share />
     </>
   );
 }
