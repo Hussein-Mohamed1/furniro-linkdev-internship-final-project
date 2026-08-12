@@ -92,6 +92,16 @@ router.delete("/:id", (req, res) => {
   });
 });
 
+// Update cart item quantity
+router.patch("/:id", (req, res) => {
+  const id = parseInt(req.params.id);
+  const { quantity } = req.body;
+  const index = cartItems.findIndex((item) => item.id === id);
+  if (index === -1) return res.status(404).json({ success: false });
+  cartItems[index].quantity = Math.max(1, Number(quantity) || 1);
+  res.json({ success: true, data: cartItems[index] });
+});
+
 // Checkout cart
 router.post("/checkout", (req, res) => {
   cartItems.length = 0;

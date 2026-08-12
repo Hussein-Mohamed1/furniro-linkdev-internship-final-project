@@ -44,6 +44,16 @@ export async function deleteCartItem(cartItemId) {
   }
 }
 
+export async function updateCartItem(cartItemId, quantity) {
+  const res = await fetch(`${API_URL}/${cartItemId}`, {
+    method: "PATCH",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ quantity }),
+  });
+  if (!res.ok) throw new Error("Failed to update quantity");
+  return (await res.json()).data;
+}
+
 export async function checkoutCart() {
   try {
     const res = await fetch(`${API_URL}/checkout`, {

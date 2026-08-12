@@ -1,7 +1,9 @@
 import { useRemoveFromCart } from "@/hooks/useCart";
+import { useCurrency } from "@/context/CurrencyContext";
 import { toast } from "sonner";
 
 function CartItem({ product }) {
+  const { formatPrice } = useCurrency();
   const { mutate: removeItem, isPending } = useRemoveFromCart();
   const handleRemove = () => {
     removeItem(product.id, {
@@ -28,7 +30,7 @@ function CartItem({ product }) {
           <span className="text-xs text-black">X</span>
 
           <span className="text-xs font-medium text-primary">
-            Rs. {Number(product.price).toLocaleString()}.00
+            {formatPrice(product.price)}
           </span>
         </div>
       </div>

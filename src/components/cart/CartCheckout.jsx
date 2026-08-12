@@ -1,9 +1,17 @@
 import { toast } from "sonner";
 import { useCurrency } from "../../context/CurrencyContext";
-import { useCheckoutCart } from "../../hooks/useCart";
+import { useCart, useCheckoutCart } from "../../hooks/useCart";
 import { Spinner } from "../ui/spinner";
 
-export default function CartCheckout({ subtotal = 250000 }) {
+export default function CartCheckout({ subtotal: propSubtotal }) {
+  const { data: cartItems = [] } = useCart();
+  const calculatedSubtotal = cartItems.reduce(
+    (acc, item) =>
+      acc + (Number(item.price) || 0) * (Number(item.quantity) || 0),
+    0,
+  );
+  const subtotal = cartItems.length > 0 ? calculatedSubtotal : (propSubtotal || 0);
+
   const { formatPrice } = useCurrency();
   const { mutate: checkoutCart, isPending } = useCheckoutCart();
   function handleCheckout() {
