@@ -4,6 +4,7 @@ import { Spinner } from "@/components/ui/spinner";
 import { useProduct } from "@/hooks/useProduct";
 import { useParams } from "react-router-dom";
 import Breadcrumb from "@/components/BreadCrumb/breadcrumb";
+import OurProducts from "@/components/common/OurProducts";
 
 export default function ProductPage() {
   const { productId } = useParams();
@@ -38,6 +39,7 @@ export default function ProductPage() {
         color={product.colorLabel}
         reviews={product.reviews}
       />
+      <OurProducts category={product.category} />
     </>
   );
 }

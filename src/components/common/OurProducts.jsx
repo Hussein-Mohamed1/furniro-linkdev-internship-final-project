@@ -3,8 +3,8 @@ import { Spinner } from "../ui/spinner";
 import ProductGrid from "./ProductGrid";
 import { useProducts } from "@/hooks/useProducts";
 
-export default function OurProducts() {
-  const { data: products, isPending } = useProducts();
+export default function OurProducts({ category }) {
+  const { data: products, isPending } = useProducts(category);
   if (isPending) {
     return (
       <div className="flex min-h-125 items-center text-primary justify-center">

@@ -10,6 +10,8 @@ export default function ProductActions({ product }) {
   const { data: cartItems } = useCart();
   const { mutate: addToCart, isPending } = useAddToCart();
 
+  if (!cartItems) return;
+
   const cartItem = cartItems?.find(
     (item) => String(item.productId) === String(product.id),
   );

@@ -6,6 +6,7 @@ import { Toaster } from "sonner";
 import App from "./App.jsx";
 import "./index.css";
 import { CurrencyProvider } from "./context/CurrencyContext.jsx";
+import ScrollToTop from "./components/common/ScrollToTop.jsx";
 
 const queryClient = new QueryClient();
 
@@ -14,6 +15,7 @@ createRoot(document.getElementById("root")).render(
     <QueryClientProvider client={queryClient}>
       <CurrencyProvider>
         <BrowserRouter>
+          <ScrollToTop />
           <App />
           <Toaster richColors position="bottom-right" />
         </BrowserRouter>

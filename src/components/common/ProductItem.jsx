@@ -1,14 +1,42 @@
 import { Link } from "react-router-dom";
 import { useCurrency } from "@/context/CurrencyContext";
+import { useAddToCart, useCart } from "@/hooks/useCart";
+import { toast } from "sonner";
 
 export default function ProductItem({ product }) {
   const { id, name, subtitle, price, oldPrice, mainImage, isNewArrival } =
     product;
-  const { formatPrice } = useCurrency();
-
   const discountPercent = oldPrice
     ? Math.round(((oldPrice - price) / oldPrice) * 100)
     : null;
+  const { formatPrice } = useCurrency();
+  const { data: cartItems } = useCart();
+  const { mutate: addToCart, isPending } = useAddToCart();
+
+  if (!cartItems) return;
+
+  const cartItem = cartItems?.find(
+    (item) => String(item.productId) === String(product.id),
+  );
+
+  const isInCart = cartItem?.productId === product.id;
+
+  const handleAddToCart = () => {
+    addToCart(
+      {
+        productId: id,
+        quantity: 1,
+      },
+      {
+        onSuccess: () => {
+          toast.success("Product added to cart");
+        },
+        onError: () => {
+          toast.error("Failed to add product to cart");
+        },
+      },
+    );
+  };
 
   return (
     <Link to={`/product/${id}`}>
@@ -47,10 +75,24 @@ export default function ProductItem({ product }) {
             </span>
           )}
         </div>
-
         <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center gap-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <button className="w-[12.625rem] h-12 bg-white text-primary font-semibold text-base">
-            Add to cart
+          <button
+            className={`w-[12.625rem] h-12 text-primary font-semibold text-base ${
+              isInCart || isPending
+                ? "bg-surface/65 cursor-not-allowed"
+                : "bg-surface cursor-pointer"
+            }`}
+            disabled={isInCart || isPending}
+            onClick={(e) => {
+              e.preventDefault();
+              handleAddToCart();
+            }}
+          >
+            {isPending
+              ? "Adding..."
+              : isInCart
+                ? "Already in Cart"
+                : "Add to cart"}
           </button>
           <div className="flex gap-5">
             <span className="flex items-center gap-1 text-white font-semibold text-base cursor-pointer">
