@@ -3,7 +3,7 @@ import { Spinner } from "../ui/spinner";
 import ProductGrid from "./ProductGrid";
 import { useProducts } from "@/hooks/useProducts";
 
-export default function OurProducts({ category }) {
+export default function OurProducts({ category, isRelated = false }) {
   const { data: products, isPending } = useProducts(category);
   if (isPending) {
     return (
@@ -16,7 +16,7 @@ export default function OurProducts({ category }) {
 
   return (
     <div className="text-center px-5 pt-10 pb-20 font-primary">
-      <h2 className="text-[2rem] font-bold text-heading mb-8">Our Products</h2>
+      <h2 className="text-[2rem] font-bold text-heading mb-8">{isRelated ? "Related" : "Our"} Products</h2>
 
       <ProductGrid products={displayProducts} />
 

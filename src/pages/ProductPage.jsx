@@ -39,7 +39,7 @@ export default function ProductPage() {
         color={product.colorLabel}
         reviews={product.reviews}
       />
-      <OurProducts category={product.category} />
+      <OurProducts category={product.category} isRelated={true} />
     </>
   );
 }
