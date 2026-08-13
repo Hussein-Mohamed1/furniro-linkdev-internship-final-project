@@ -25,7 +25,7 @@ export default function Shop() {
     // Filter by category
     if (filterCategory !== "all") {
       result = result.filter(
-        (p) => p.category?.toLowerCase() === filterCategory.toLowerCase()
+        (p) => p.category?.toLowerCase() === filterCategory.toLowerCase(),
       );
     }
 
@@ -51,7 +51,10 @@ export default function Shop() {
           Failed to load products. Please try again later.
         </div>
       ) : (
-        <Pagination products={processedProducts} itemsPerPage={Number(itemsPerPage)}>
+        <Pagination
+          products={processedProducts}
+          itemsPerPage={Number(itemsPerPage)}
+        >
           {(currentProducts, resultsText) => (
             <>
               <ShopToolbar
