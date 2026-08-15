@@ -1,20 +1,59 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+# Furniro - LinkDev Internship Final Project
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+Furniro is a responsive furniture e-commerce website developed as the final project for the LinkDev Frontend Internship 2026.
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+The website allows users to browse and explore a collection of furniture products and manage their shopping cart through a modern and responsive interface.
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
+## Technologies & Tools
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+- React
+- Vite
+- Tailwind CSS
+- shadcn/ui
+- JavaScript
+- IcoMoon
+
+## Features
+
+* Home page
+* Shop page
+* Product details
+* Shopping cart
+* Responsive design
+* Product filtering and interactions
+* Customization options:
+
+  * Dark mode
+  * Primary color switcher
+  * Currency selection
+  * Font family selection
+  * Font size selection
+
+## Getting Started
+
+### Frontend
+
+From the project root:
+
+```bash
+npm install
+npm run dev
+```
+
+### Mock Server
+
+Open another terminal and run:
+
+```bash
+cd mock-server
+npm install
+npm run dev
+```
+
+The mock server provides the data used by the website.
+
+## Project
+
+**Furniro** — Furniture E-commerce Website
+
+Developed as a team project during the LinkDev Frontend Internship 2026.
